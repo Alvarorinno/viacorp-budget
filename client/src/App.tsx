@@ -16,8 +16,8 @@ function AppContent() {
   const [page, setPage] = useState<Page>('dashboard');
   const [eventsMonth, setEventsMonth] = useState('');
 
-  // Rol 'eventos' siempre ve solo la vista de eventos, sin importar el estado interno
-  const activePage: Page = user?.role === 'eventos' ? 'events' : page;
+  // Rol 'eventos' solo ve Eventos y Comparativa anual, sin importar el estado interno
+  const activePage: Page = user?.role === 'eventos' && page !== 'compare' ? 'events' : page;
 
   // Navega a Eventos pre-filtrando por mes
   const navToEvents = (month: string) => {
@@ -27,7 +27,7 @@ function AppContent() {
 
   // Cuando el usuario cambia de página desde el sidebar, limpia el filtro de mes
   const handleSetPage = (p: Page) => {
-    if (user?.role === 'eventos') return;
+    if (user?.role === 'eventos' && p !== 'events' && p !== 'compare') return;
     setPage(p);
     if (p === 'events') setEventsMonth('');
   };

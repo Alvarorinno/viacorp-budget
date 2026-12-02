@@ -19,6 +19,7 @@ export default function Layout({ page, setPage, children }: Props) {
   const isEventosOnly = user?.role === 'eventos';
   const navItems = isEventosOnly ? [
     { id: 'events' as Page, label: 'Eventos / Proyectos', icon: Table2 },
+    { id: 'compare' as Page, label: 'Comparativa anual', icon: GitCompare },
   ] : [
     { id: 'dashboard' as Page, label: 'Dashboard', icon: BarChart3 },
     { id: 'events' as Page, label: 'Eventos / Proyectos', icon: Table2 },

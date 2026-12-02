@@ -8,7 +8,7 @@ const router = Router();
 router.use(authMiddleware);
 
 router.get('/', async (req, res) => {
-  if (!['director', 'viewer'].includes(req.user.role)) return res.status(403).json({ error: 'Sin permiso' });
+  if (!['director', 'viewer', 'eventos'].includes(req.user.role)) return res.status(403).json({ error: 'Sin permiso' });
   try {
     await ensureSchema();
     const events = await sql`SELECT year, mes_evento, presupuesto, costo FROM events`;
