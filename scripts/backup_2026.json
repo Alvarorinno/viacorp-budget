@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-11-28T14:57:50.876Z",
+  "fecha": "2026-12-02T01:02:39.786Z",
   "events": [
     {
       "id": 93,
@@ -413,9 +413,9 @@
       "mes_evento": "Agosto",
       "mes_facturacion": "Septiembre",
       "por_cobrar": null,
-      "estado_pago": "PENDIENTE",
+      "estado_pago": "",
       "created_at": "2026-08-12 14:36:20",
-      "updated_at": "2026-09-29 15:42:12"
+      "updated_at": "2026-12-01 11:34:41"
     },
     {
       "id": 119,
@@ -429,9 +429,9 @@
       "mes_evento": "Agosto",
       "mes_facturacion": "Septiembre",
       "por_cobrar": null,
-      "estado_pago": "PENDIENTE",
+      "estado_pago": "",
       "created_at": "2026-08-12 14:36:20",
-      "updated_at": "2026-09-29 15:42:31"
+      "updated_at": "2026-12-01 11:34:37"
     },
     {
       "id": 120,
@@ -2200,14 +2200,14 @@
       "descripcion": "MECANIZADO DOWNY Y ARIEL ",
       "presupuesto": 1168769,
       "costo": 355511,
-      "factura": null,
-      "fecha_facturacion": null,
+      "factura": "3655",
+      "fecha_facturacion": "2026-12-01",
       "mes_evento": "Agosto",
-      "mes_facturacion": null,
+      "mes_facturacion": "Diciembre",
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-18 18:53:01",
-      "updated_at": "2026-11-26 15:02:00"
+      "updated_at": "2026-12-01 11:28:47"
     },
     {
       "id": 232,
@@ -2637,9 +2637,9 @@
       "mes_evento": "Septiembre",
       "mes_facturacion": "Octubre",
       "por_cobrar": null,
-      "estado_pago": "SALDO X FACTURAR",
+      "estado_pago": "",
       "created_at": "2026-09-03 21:56:53",
-      "updated_at": "2026-11-26 15:02:00"
+      "updated_at": "2026-12-01 11:35:23"
     },
     {
       "id": 260,
@@ -3192,14 +3192,14 @@
       "descripcion": "STAND GILLETTE 2026",
       "presupuesto": 21609840,
       "costo": 13082544,
-      "factura": null,
-      "fecha_facturacion": null,
+      "factura": "3653",
+      "fecha_facturacion": "2026-12-01",
       "mes_evento": "Octubre",
-      "mes_facturacion": null,
+      "mes_facturacion": "Diciembre",
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-10-20 15:40:11",
-      "updated_at": "2026-11-26 15:02:00"
+      "updated_at": "2026-12-01 11:29:07"
     },
     {
       "id": 296,
@@ -3368,14 +3368,14 @@
       "descripcion": "STAND GILLETTE CLARO ARENA 2026",
       "presupuesto": 14164058,
       "costo": 8689870,
-      "factura": null,
-      "fecha_facturacion": null,
+      "factura": "3654",
+      "fecha_facturacion": "2026-12-01",
       "mes_evento": "Octubre",
-      "mes_facturacion": null,
+      "mes_facturacion": "Diciembre",
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-10-29 14:47:07",
-      "updated_at": "2026-11-11 15:37:48"
+      "updated_at": "2026-12-01 11:29:20"
     },
     {
       "id": 307,
@@ -3608,14 +3608,14 @@
       "descripcion": "ENVIOS INFLUENCER GILLETTE Y SECRET",
       "presupuesto": 235200,
       "costo": 58997,
-      "factura": null,
-      "fecha_facturacion": null,
+      "factura": "3660",
+      "fecha_facturacion": "2026-12-11",
       "mes_evento": "Noviembre",
-      "mes_facturacion": null,
+      "mes_facturacion": "Diciembre",
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-04 15:30:35",
-      "updated_at": "2026-11-26 15:02:00"
+      "updated_at": "2026-12-01 11:31:43"
     },
     {
       "id": 323,
@@ -3640,14 +3640,14 @@
       "descripcion": "CLOROX FERIA DIMERC NOV 2026",
       "presupuesto": 4629598,
       "costo": 3166980,
-      "factura": null,
-      "fecha_facturacion": null,
+      "factura": "3628",
+      "fecha_facturacion": "2026-11-13",
       "mes_evento": "Noviembre",
-      "mes_facturacion": null,
+      "mes_facturacion": "Noviembre",
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-11 15:46:56",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-12-01 12:09:39"
     },
     {
       "id": 325,
@@ -3896,14 +3896,14 @@
       "descripcion": "MINERVA ACTIVACION PUL WALMART DICIEMBRE",
       "presupuesto": 4773650,
       "costo": 3340000,
-      "factura": null,
-      "fecha_facturacion": null,
+      "factura": "3659",
+      "fecha_facturacion": "2026-12-01",
       "mes_evento": "Diciembre",
-      "mes_facturacion": null,
+      "mes_facturacion": "Diciembre",
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:16:25",
-      "updated_at": "2026-11-20 23:16:25"
+      "updated_at": "2026-12-01 11:27:43"
     },
     {
       "id": 341,
@@ -3955,19 +3955,19 @@
     },
     {
       "id": 344,
-      "estimacion": "4221",
+      "estimacion": "4211",
       "cliente": "NUTRISCO",
       "descripcion": "NUTRISCO FLYER NUTRISCOMARKET",
       "presupuesto": 74750,
       "costo": 50000,
-      "factura": null,
-      "fecha_facturacion": null,
+      "factura": "3657",
+      "fecha_facturacion": "2026-12-01",
       "mes_evento": "Diciembre",
-      "mes_facturacion": null,
+      "mes_facturacion": "Diciembre",
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:19:04",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-12-01 11:37:36"
     },
     {
       "id": 345,
@@ -4088,14 +4088,14 @@
       "descripcion": "NUTRISCO GIFTCARD CONCURSO NOVIEMBRE",
       "presupuesto": 655500,
       "costo": 570000,
-      "factura": null,
-      "fecha_facturacion": null,
+      "factura": "3656",
+      "fecha_facturacion": "2026-12-01",
       "mes_evento": "Diciembre",
-      "mes_facturacion": null,
+      "mes_facturacion": "Diciembre",
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:23:56",
-      "updated_at": "2026-11-20 23:23:56"
+      "updated_at": "2026-12-01 11:38:07"
     },
     {
       "id": 354,
