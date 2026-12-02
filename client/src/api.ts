@@ -14,12 +14,22 @@ export const login = async (username: string, password: string) => {
   return data;
 };
 
-export const getEvents = async (): Promise<Event[]> => {
-  const { data } = await api.get('/events');
+export const getEvents = async (year: number): Promise<Event[]> => {
+  const { data } = await api.get('/events', { params: { year } });
   return data;
 };
 
-export const createEvent = async (payload: Partial<Event>): Promise<Event> => {
+export const getClients = async (): Promise<string[]> => {
+  const { data } = await api.get('/events/clients');
+  return data;
+};
+
+export const getComparison = async () => {
+  const { data } = await api.get('/compare');
+  return data;
+};
+
+export const createEvent = async (payload: Partial<Event> & { year: number }): Promise<Event> => {
   const { data } = await api.post('/events', payload);
   return data;
 };
@@ -33,8 +43,8 @@ export const deleteEvent = async (id: number): Promise<void> => {
   await api.delete(`/events/${id}`);
 };
 
-export const getStats = async (): Promise<Stats> => {
-  const { data } = await api.get('/stats');
+export const getStats = async (year?: number): Promise<Stats> => {
+  const { data } = await api.get('/stats', { params: { year } });
   return data;
 };
 

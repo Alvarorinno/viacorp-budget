@@ -5,7 +5,7 @@
       "name": "viacorp-frontend",
       "runtimeExecutable": "npm",
       "runtimeArgs": ["run", "dev", "--", "--port", "5173"],
-      "cwd": "/Users/alvaro/Desktop/viacorp-budget/client",
+      "cwd": "/Users/alvaro/Desktop/Claude/viacorp-budget/client",
       "port": 5173
     }
   ]

@@ -7,6 +7,7 @@ import MarginByMonth from '../components/charts/MarginByMonth';
 import BillingStatusChart from '../components/charts/BillingStatusChart';
 import FacturadoVsPresupuesto from '../components/charts/FacturadoVsPresupuesto';
 import { useAuth } from '../context/AuthContext';
+import { useYear } from '../context/YearContext';
 import {
   TrendingUp, DollarSign, BarChart2, Receipt, AlertCircle, Layers, FileDown, X, Download, Building2, Mail, CheckCircle, ArrowRight
 } from 'lucide-react';
@@ -39,7 +40,7 @@ function scenarioReached(mb: number | null, scenarios: Scenario[]): Scenario | n
 }
 
 function ReportModal({ onClose, stats }: { onClose: () => void; stats: Stats }) {
-  const year = new Date().getFullYear();
+  const { year } = useYear();
   const today = new Date().toLocaleDateString('es-CL', { day: '2-digit', month: 'long', year: 'numeric' });
   const [scenarios, setScenarios] = useState<Scenario[]>([]);
   const [monthly, setMonthly]     = useState<MonthRow[]>([]);
@@ -51,7 +52,7 @@ function ReportModal({ onClose, stats }: { onClose: () => void; stats: Stats }) 
   const [loadingB, setLoadingB]   = useState(true);
 
   useEffect(() => {
-    getBudget(year).then(d => { setScenarios(d.scenarios); setMonthly(d.monthly); }).finally(() => setLoadingB(false));
+    getBudget(year).then(d => { setScenarios(d.scenarios.filter((s: Scenario) => s.amount > 0)); setMonthly(d.monthly); }).finally(() => setLoadingB(false));
   }, []);
 
   const filename = `MrTom_Reporte_${year}_${new Date().toISOString().slice(0,10)}.pdf`;
@@ -608,12 +609,13 @@ function ChartCard({ title, children }: { title: string; children: React.ReactNo
 
 export default function Dashboard({ onMonthClick }: { onMonthClick?: (month: string) => void }) {
   const { user } = useAuth();
+  const { year } = useYear();
   const [stats, setStats] = useState<Stats | null>(null);
   const [loading, setLoading] = useState(true);
   const [showReport, setShowReport] = useState(false);
 
   useEffect(() => {
-    getStats().then(setStats).finally(() => setLoading(false));
+    getStats(year).then(setStats).finally(() => setLoading(false));
   }, []);
 
   if (loading) {
@@ -675,7 +677,7 @@ export default function Dashboard({ onMonthClick }: { onMonthClick?: (month: str
         <KpiCard
           label="MB%"
           value={`${kpis.mbPct.toFixed(1)}%`}
-          sub="Promedio 2026"
+          sub={`Promedio ${year}`}
           icon={<BarChart2 size={20} className="text-amber-600" />}
           color="text-amber-700"
           bg="bg-amber-50"

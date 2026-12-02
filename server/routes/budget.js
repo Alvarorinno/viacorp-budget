@@ -1,6 +1,7 @@
 import { Router } from 'express';
 import sql, { query } from '../db.js';
 import { authMiddleware } from './auth.js';
+import { ensureSchema } from '../years.js';
 
 const router = Router();
 router.use(authMiddleware);
@@ -11,11 +12,14 @@ router.get('/:year', async (req, res) => {
   if (!['director', 'viewer'].includes(req.user.role)) return res.status(403).json({ error: 'Sin permiso' });
   const year = Number(req.params.year);
   try {
+    await ensureSchema();
     const countRes = await sql`SELECT COUNT(*) as n FROM budget_scenarios WHERE year = ${year}`;
     if (Number(countRes[0].n) === 0) {
-      const base = await sql`SELECT * FROM budget_scenarios WHERE year = 2026 ORDER BY sort_order`;
+      // Año nuevo: mismos escenarios del último año anterior, con monto en cero
+      const base = await sql`SELECT * FROM budget_scenarios
+        WHERE year = (SELECT MAX(year) FROM budget_scenarios WHERE year < ${year}) ORDER BY sort_order`;
       for (const s of base) {
-        await sql`INSERT INTO budget_scenarios (year, name, amount, color, sort_order) VALUES (${year}, ${s.name}, ${s.amount}, ${s.color}, ${s.sort_order})`;
+        await sql`INSERT INTO budget_scenarios (year, name, amount, color, sort_order) VALUES (${year}, ${s.name}, 0, ${s.color}, ${s.sort_order})`;
       }
     }
 
@@ -23,7 +27,7 @@ router.get('/:year', async (req, res) => {
     const mbByMonth = await sql`
       SELECT mes_evento, SUM(presupuesto - costo) as mb_real, COUNT(*) as eventos
       FROM events
-      WHERE mes_evento IS NOT NULL AND mes_evento != ''
+      WHERE year = ${year} AND mes_evento IS NOT NULL AND mes_evento != ''
       GROUP BY mes_evento
     `;
 

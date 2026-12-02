@@ -1,6 +1,7 @@
 import { Router } from 'express';
 import sql from '../db.js';
 import { authMiddleware } from './auth.js';
+import { ensureSchema, parseYear } from '../years.js';
 
 const router = Router();
 router.use(authMiddleware);
@@ -9,7 +10,8 @@ const MONTH_ORDER = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','A
 
 router.get('/', async (req, res) => {
   try {
-    const rawEvents = await sql`SELECT *, (presupuesto - costo) as mb FROM events`;
+    await ensureSchema();
+    const rawEvents = await sql`SELECT *, (presupuesto - costo) as mb FROM events WHERE year = ${parseYear(req.query.year)}`;
     const events = rawEvents.map(r => ({ ...r, presupuesto: Number(r.presupuesto || 0), costo: Number(r.costo || 0), mb: Number(r.presupuesto || 0) - Number(r.costo || 0) }));
 
     const totalPresupuesto = events.reduce((s, e) => s + e.presupuesto, 0);

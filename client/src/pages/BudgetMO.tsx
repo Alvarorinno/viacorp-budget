@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { getBudget, updateScenario } from '../api';
 import { useAuth } from '../context/AuthContext';
+import { useYear } from '../context/YearContext';
 import { Pencil, Check, X, TrendingUp, TrendingDown, Target } from 'lucide-react';
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ReferenceLine, ResponsiveContainer, Cell } from 'recharts';
 
@@ -35,13 +36,14 @@ const SCENARIO_STYLES: Record<string, { bg: string; text: string; border: string
 // Determina el escenario alcanzado para un valor de MB
 function getScenarioReached(mb: number | null, scenarios: Scenario[]): Scenario | null {
   if (mb == null) return null;
+  scenarios = scenarios.filter(s => s.amount > 0);
   const sorted = [...scenarios].sort((a, b) => b.amount - a.amount);
   return sorted.find(s => mb >= s.amount) ?? null;
 }
 
 // Escenario siguiente al alcanzado
 function getNextScenario(reached: Scenario | null, scenarios: Scenario[]): Scenario | null {
-  const sorted = [...scenarios].sort((a, b) => a.amount - b.amount);
+  const sorted = scenarios.filter(s => s.amount > 0).sort((a, b) => a.amount - b.amount);
   if (!reached) return sorted[0] ?? null;
   const idx = sorted.findIndex(s => s.id === reached.id);
   return sorted[idx + 1] ?? null;
@@ -64,8 +66,7 @@ const SCENARIO_COLORS_HEX: Record<string, string> = {
 export default function BudgetMO() {
   const { user } = useAuth();
   const canEdit = user?.role === 'director';
-  const currentYear = new Date().getFullYear();
-  const [year, setYear] = useState(currentYear);
+  const { year } = useYear();
   const [scenarios, setScenarios] = useState<Scenario[]>([]);
   const [monthly, setMonthly] = useState<MonthRow[]>([]);
   const [loading, setLoading] = useState(true);
@@ -122,7 +123,8 @@ export default function BudgetMO() {
   const mbAcumulado = monthsWithData.reduce((s, m) => s + (m.mb_real ?? 0), 0);
 
   // Comparar acumulado vs escenario × nMeses (umbral proporcional)
-  const sortedScenarios = [...scenarios].sort((a, b) => a.amount - b.amount);
+  const sortedScenarios = scenarios.filter(s => s.amount > 0).sort((a, b) => a.amount - b.amount);
+  const hasTargets = sortedScenarios.length > 0;
   const scenarioAcum = getScenarioReached(
     mbAcumulado,
     sortedScenarios.map(s => ({ ...s, amount: s.amount * nMeses }))
@@ -160,21 +162,11 @@ export default function BudgetMO() {
 
   return (
     <div className="space-y-6">
-      {/* Header + selector año */}
+      {/* Header */}
       <div className="flex items-center justify-between flex-wrap gap-3">
         <div>
           <h2 className="text-xl font-bold text-gray-900">Presupuesto Margen Bruto</h2>
           <p className="text-sm text-gray-500 mt-0.5">MB real mensual vs escenarios presupuestados</p>
-        </div>
-        <div className="flex items-center gap-2">
-          <span className="text-sm text-gray-500">Año:</span>
-          <select
-            value={year}
-            onChange={e => setYear(Number(e.target.value))}
-            className="text-sm border border-gray-300 rounded-lg px-3 py-2 bg-white focus:ring-2 focus:ring-brand-400 outline-none"
-          >
-            {[2024, 2025, 2026, 2027, 2028].map(y => <option key={y}>{y}</option>)}
-          </select>
         </div>
       </div>
 
@@ -201,7 +193,7 @@ export default function BudgetMO() {
               </span>
             ) : (
               <span className="inline-flex text-xs font-semibold px-2.5 py-0.5 rounded-full bg-red-100 text-red-600 w-fit">
-                Bajo Break Even
+                {hasTargets ? 'Bajo Break Even' : 'Sin montos definidos'}
               </span>
             )}
           </div>
@@ -211,7 +203,7 @@ export default function BudgetMO() {
             <div className="flex items-center gap-2">
               <Target size={16} className={nextStyle ? nextStyle.text : 'text-gray-400'} />
               <span className={`text-xs font-semibold uppercase tracking-wide ${nextStyle ? nextStyle.text : 'text-gray-400'}`}>
-                {nextScenario ? `Brecha → ${nextScenario.name}` : 'Escenario máximo alcanzado'}
+                {nextScenario ? `Brecha → ${nextScenario.name}` : hasTargets ? 'Escenario máximo alcanzado' : 'Brecha'}
               </span>
             </div>
             {gapToNext != null ? (
@@ -230,7 +222,7 @@ export default function BudgetMO() {
                 </p>
               </>
             ) : (
-              <p className="text-xl font-bold text-emerald-700">🏆 Sobre todos los escenarios</p>
+              <p className={`text-xl font-bold ${hasTargets ? 'text-emerald-700' : 'text-gray-400'}`}>{hasTargets ? '🏆 Sobre todos los escenarios' : `Ingresa los montos de ${year}`}</p>
             )}
           </div>
         </div>
@@ -362,7 +354,7 @@ export default function BudgetMO() {
                     {fmtCLP(row.mb_real)}
                   </td>
                   {scenarios.map(s => {
-                    const diff = row.mb_real != null ? row.mb_real - s.amount : null;
+                    const diff = row.mb_real != null && s.amount > 0 ? row.mb_real - s.amount : null;
                     return (
                       <td key={s.id} className={`py-3 px-4 text-right text-xs font-medium ${diff == null ? 'text-gray-300' : diff >= 0 ? 'text-green-700' : 'text-red-500'}`}>
                         {diff == null ? '—' : `${diff >= 0 ? '+' : ''}${fmtCLP(diff)}`}
@@ -376,7 +368,7 @@ export default function BudgetMO() {
                       </span>
                     ) : (
                       <span className="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-gray-100 text-gray-400">
-                        {row.mb_real != null ? 'Bajo Break Even' : '—'}
+                        {row.mb_real != null && hasTargets ? 'Bajo Break Even' : '—'}
                       </span>
                     )}
                   </td>
@@ -394,6 +386,7 @@ export default function BudgetMO() {
               <td className="py-3 px-5 text-right font-bold text-gray-900 text-base">{fmtCLP(totalMB)}</td>
               {scenarios.map(s => {
                 const diff = totalMB - s.amount * 12;
+                if (s.amount <= 0) return <td key={s.id} className="py-3 px-4 text-right text-xs text-gray-300">—</td>;
                 return (
                   <td key={s.id} className={`py-3 px-4 text-right text-xs font-semibold ${diff >= 0 ? 'text-green-700' : 'text-red-500'}`}>
                     {diff >= 0 ? '+' : ''}{fmtCLP(diff)}

@@ -1,6 +1,7 @@
 import { useEffect, useState, useMemo } from 'react';
-import { getEvents, updateEvent, createEvent, deleteEvent } from '../api';
+import { getEvents, getClients, updateEvent, createEvent, deleteEvent } from '../api';
 import { useAuth } from '../context/AuthContext';
+import { useYear } from '../context/YearContext';
 import type { Event } from '../types';
 import ClientSelect from '../components/ClientSelect';
 import { Plus, Pencil, Trash2, Check, X, Search, ChevronUp, ChevronDown, AlertCircle, Download } from 'lucide-react';
@@ -27,31 +28,30 @@ const getMesFromDate = (dateStr: string | null | undefined): string => {
 const mesFact = (e: Event) =>
   e.fecha_facturacion ? getMesFromDate(e.fecha_facturacion) : (e.mes_facturacion || '—');
 
-// Mes anterior al actual (0-based). Julio anterior = mínimo editable para director.
-// Ejemplo: hoy = Agosto (7) → minEditableIdx = 6 (Julio). Junio (5) y antes = bloqueado.
-const currentMonthIdx = new Date().getMonth();
-const minEditableIdx  = currentMonthIdx - 1; // mes anterior inclusive es editable
+// Para el director queda bloqueado todo lo anterior al mes previo al actual
+const now = new Date();
+const minDate = new Date(now.getFullYear(), now.getMonth() - 1, 1);
+const MIN_EDITABLE = minDate.getFullYear() * 12 + minDate.getMonth();
 
-const isDirectorMonthLocked = (mes_evento: string | null | undefined): boolean => {
-  if (!mes_evento) return false;
-  const idx = MONTHS.indexOf(mes_evento);
-  return idx !== -1 && idx < minEditableIdx;
+const isMonthLocked = (year: number, mes: string | null | undefined): boolean => {
+  const idx = MONTHS.indexOf(mes ?? '');
+  return idx !== -1 && year * 12 + idx < MIN_EDITABLE;
 };
 
-// Meses disponibles para crear nuevos eventos (director): solo desde mes anterior en adelante
-const isEventLocked = (e: Event) => isDirectorMonthLocked(e.mes_evento);
-
-const EDITABLE_MONTHS = MONTHS.filter((_, idx) => idx >= minEditableIdx);
-
-const EMPTY: Partial<Event> = {
+const emptyEvent = (months: string[]): Partial<Event> => ({
   estimacion: '', cliente: '', descripcion: '', presupuesto: 0, costo: 0,
-  mes_evento: EDITABLE_MONTHS[0] ?? 'Enero', factura: '', fecha_facturacion: '', mes_facturacion: '', estado_pago: ''
-};
+  mes_evento: months[0] ?? 'Enero', factura: '', fecha_facturacion: '', mes_facturacion: '', estado_pago: ''
+});
 
 type SortKey = keyof Event;
 
 export default function Events({ initialMonth = '' }: { initialMonth?: string }) {
   const { user } = useAuth();
+  const { year } = useYear();
+  const EDITABLE_MONTHS = MONTHS.filter(m => !isMonthLocked(year, m));
+  const EMPTY = emptyEvent(EDITABLE_MONTHS);
+  const isEventLocked = (e: Event) => isMonthLocked(year, e.mes_evento);
+  const [allClients, setAllClients] = useState<string[]>([]);
   const [events, setEvents] = useState<Event[]>([]);
   const [loading, setLoading] = useState(true);
   const [editId, setEditId] = useState<number | null>(null);
@@ -74,10 +74,14 @@ export default function Events({ initialMonth = '' }: { initialMonth?: string })
   const isFinance  = user?.role === 'finanzas';
   const isViewer   = user?.role === 'viewer';
 
-  const load = () => getEvents().then(setEvents).finally(() => setLoading(false));
+  const load = () => {
+    getClients().then(setAllClients).catch(() => {});
+    return getEvents(year).then(setEvents).finally(() => setLoading(false));
+  };
   useEffect(() => { load(); }, []);
 
   const clients = useMemo(() => [...new Set(events.map(e => e.cliente))].sort(), [events]);
+  const knownClients = useMemo(() => [...new Set([...allClients, ...clients])].sort(), [allClients, clients]);
 
   const pendingCount = useMemo(() => events.filter(e => !e.factura).length, [events]);
 
@@ -133,7 +137,7 @@ export default function Events({ initialMonth = '' }: { initialMonth?: string })
     }
     const wb = XLSX.utils.book_new();
     XLSX.utils.book_append_sheet(wb, ws, 'Eventos');
-    XLSX.writeFile(wb, `eventos_proyectos_${new Date().toISOString().slice(0, 10)}.xlsx`);
+    XLSX.writeFile(wb, `eventos_proyectos_${year}_${new Date().toISOString().slice(0, 10)}.xlsx`);
   };
 
   const handleSort = (key: SortKey) => {
@@ -165,7 +169,7 @@ export default function Events({ initialMonth = '' }: { initialMonth?: string })
     if (!newData.presupuesto || newData.presupuesto <= 0) { setFormError('Ingresa un Presupuesto válido mayor a 0.'); return; }
     setSaving(true);
     try {
-      const created = await createEvent(newData);
+      const created = await createEvent({ ...newData, year });
       setEvents(prev => [...prev, created]);
       setShowNew(false);
       setNewData(EMPTY);
@@ -263,7 +267,7 @@ export default function Events({ initialMonth = '' }: { initialMonth?: string })
           >
             <Download size={16} /> Descargar Excel
           </button>
-          {isDirector && (
+          {isDirector && EDITABLE_MONTHS.length > 0 && (
             <button
               onClick={() => setShowNew(true)}
               className="flex items-center gap-2 bg-brand-800 hover:bg-brand-900 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors"
@@ -296,7 +300,7 @@ export default function Events({ initialMonth = '' }: { initialMonth?: string })
               className="text-sm border rounded-lg px-3 py-2 focus:ring-2 focus:ring-blue-400 outline-none"
             />
             <ClientSelect
-              clients={clients}
+              clients={knownClients}
               value={newData.cliente || ''}
               onChange={cliente => { setNewData(p => ({ ...p, cliente })); setFormError(''); }}
               className={`text-sm border rounded-lg px-3 py-2 focus:ring-2 focus:ring-blue-400 outline-none ${formError && !newData.cliente?.trim() ? 'border-red-400 bg-red-50' : ''}`}
@@ -389,7 +393,7 @@ export default function Events({ initialMonth = '' }: { initialMonth?: string })
                   </td>
                   <td className="py-2 px-3 bg-blue-50/30">
                     {isEditing(e) && isDirector
-                      ? <ClientSelect clients={clients} value={editData.cliente ?? ''} onChange={cliente => setEditData(p => ({ ...p, cliente }))} className="w-36 text-xs border border-blue-300 rounded px-1.5 py-1 outline-none" />
+                      ? <ClientSelect clients={knownClients} value={editData.cliente ?? ''} onChange={cliente => setEditData(p => ({ ...p, cliente }))} className="w-36 text-xs border border-blue-300 rounded px-1.5 py-1 outline-none" />
                       : <span className="font-semibold text-gray-800">{e.cliente}</span>}
                   </td>
                   <td className="py-2 px-3 max-w-xs bg-blue-50/30">

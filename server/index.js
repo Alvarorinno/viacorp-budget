@@ -7,6 +7,7 @@ import eventsRouter from './routes/events.js';
 import statsRouter from './routes/stats.js';
 import budgetRouter from './routes/budget.js';
 import reportRouter from './routes/report.js';
+import compareRouter from './routes/compare.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const app = express();
@@ -28,6 +29,7 @@ app.use('/api/events', eventsRouter);
 app.use('/api/stats', statsRouter);
 app.use('/api/budget', budgetRouter);
 app.use('/api/report', reportRouter);
+app.use('/api/compare', compareRouter);
 app.get('/api/health', (_, res) => res.json({ ok: true, platform: isVercel ? 'vercel' : 'local' }));
 
 if (isProd && !isVercel) {

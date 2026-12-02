@@ -2,31 +2,39 @@ import { Router } from 'express';
 import sql, { query } from '../db.js';
 import { authMiddleware } from './auth.js';
 import { normalizeCliente } from '../clientes.js';
+import { MONTHS, ensureSchema, parseYear, isMonthLocked, minEditableMonth } from '../years.js';
 
 const router = Router();
 router.use(authMiddleware);
+router.use(async (req, res, next) => {
+  try { await ensureSchema(); next(); }
+  catch (err) { console.error(err); res.status(500).json({ error: 'Error del servidor' }); }
+});
 
 const DIRECTOR_FIELDS = ['estimacion', 'cliente', 'descripcion', 'presupuesto', 'costo', 'mes_evento'];
 const FINANCE_FIELDS  = ['factura', 'fecha_facturacion', 'mes_facturacion', 'estado_pago'];
-const MONTHS = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
-
-// Meses anteriores al mes previo al actual están bloqueados para el director.
-// Ejemplo: si hoy es Agosto (idx 7), minEditableIdx = 6 (Julio). Junio y antes = bloqueado.
-const isDirectorMonthLocked = (mes_evento) => {
-  if (!mes_evento) return false;
-  const idx = MONTHS.indexOf(mes_evento);
-  const minEditableIdx = new Date().getMonth() - 1;
-  return idx !== -1 && idx < minEditableIdx;
-};
 
 const isDirectorLike = role => role === 'director' || role === 'eventos';
+
+const lockedMessage = () => {
+  const min = minEditableMonth();
+  return `Mes cerrado — solo editable desde ${MONTHS[min.month]} ${min.year} en adelante`;
+};
 
 const toObj = row => row ? { ...row, mb: Number(row.presupuesto || 0) - Number(row.costo || 0) } : null;
 
 router.get('/', async (req, res) => {
   try {
-    const events = await sql`SELECT *, (presupuesto - costo) as mb FROM events ORDER BY mes_evento, id`;
+    const events = await sql`SELECT *, (presupuesto - costo) as mb FROM events WHERE year = ${parseYear(req.query.year)} ORDER BY mes_evento, id`;
     res.json(events.map(toObj));
+  } catch (err) { console.error(err); res.status(500).json({ error: 'Error del servidor' }); }
+});
+
+// Lista de clientes común a todos los años
+router.get('/clients', async (req, res) => {
+  try {
+    const rows = await sql`SELECT DISTINCT cliente FROM events ORDER BY cliente`;
+    res.json(rows.map(r => r.cliente));
   } catch (err) { console.error(err); res.status(500).json({ error: 'Error del servidor' }); }
 });
 
@@ -34,13 +42,12 @@ router.post('/', async (req, res) => {
   if (!isDirectorLike(req.user.role)) return res.status(403).json({ error: 'Sin permiso para crear eventos' });
   const { estimacion, cliente, descripcion, presupuesto, costo, mes_evento } = req.body;
   if (!cliente) return res.status(400).json({ error: 'Cliente es requerido' });
-  if (isDirectorMonthLocked(mes_evento)) {
-    return res.status(403).json({ error: `No se puede crear un evento en un mes cerrado. Mínimo: ${MONTHS[new Date().getMonth() - 1]}` });
-  }
+  const year = parseYear(req.body.year);
+  if (isMonthLocked(year, mes_evento)) return res.status(403).json({ error: lockedMessage() });
   try {
     const rows = await sql`
-      INSERT INTO events (estimacion, cliente, descripcion, presupuesto, costo, mes_evento)
-      VALUES (${estimacion ?? null}, ${normalizeCliente(cliente)}, ${descripcion ?? null}, ${presupuesto || 0}, ${costo || 0}, ${mes_evento ?? null})
+      INSERT INTO events (estimacion, cliente, descripcion, presupuesto, costo, mes_evento, year)
+      VALUES (${estimacion ?? null}, ${normalizeCliente(cliente)}, ${descripcion ?? null}, ${presupuesto || 0}, ${costo || 0}, ${mes_evento ?? null}, ${year})
       RETURNING id
     `;
     const event = (await sql`SELECT *, (presupuesto - costo) as mb FROM events WHERE id = ${rows[0].id}`)[0];
@@ -55,8 +62,8 @@ router.put('/:id', async (req, res) => {
   if (req.user.role === 'viewer') return res.status(403).json({ error: 'Sin permiso para editar' });
 
   // Bloqueo temporal: directores no pueden editar meses cerrados (antes del mes anterior al actual)
-  if (isDirectorLike(req.user.role) && isDirectorMonthLocked(existing.mes_evento)) {
-    return res.status(403).json({ error: `Mes cerrado — solo editable desde ${MONTHS[new Date().getMonth() - 1]} en adelante` });
+  if (isDirectorLike(req.user.role) && isMonthLocked(existing.year, existing.mes_evento)) {
+    return res.status(403).json({ error: lockedMessage() });
   }
 
   const allowedFields = isDirectorLike(req.user.role) ? DIRECTOR_FIELDS : FINANCE_FIELDS;

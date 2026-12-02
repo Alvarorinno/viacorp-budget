@@ -4,12 +4,15 @@ import Login from './pages/Login';
 import Dashboard from './pages/Dashboard';
 import Events from './pages/Events';
 import BudgetMO from './pages/BudgetMO';
+import Compare from './pages/Compare';
+import { YearProvider, useYear } from './context/YearContext';
 import Layout from './components/Layout';
 
-type Page = 'dashboard' | 'events' | 'budget';
+type Page = 'dashboard' | 'events' | 'budget' | 'compare';
 
 function AppContent() {
   const { user } = useAuth();
+  const { year } = useYear();
   const [page, setPage] = useState<Page>('dashboard');
   const [eventsMonth, setEventsMonth] = useState('');
 
@@ -33,11 +36,16 @@ function AppContent() {
 
   return (
     <Layout page={activePage} setPage={handleSetPage}>
-      {activePage === 'dashboard'
-        ? <Dashboard onMonthClick={navToEvents} />
-        : activePage === 'budget'
-        ? <BudgetMO />
-        : <Events initialMonth={eventsMonth} />}
+      {/* key: al cambiar de año la vista se vuelve a cargar */}
+      <div key={year} className="h-full">
+        {activePage === 'dashboard'
+          ? <Dashboard onMonthClick={navToEvents} />
+          : activePage === 'budget'
+          ? <BudgetMO />
+          : activePage === 'compare'
+          ? <Compare />
+          : <Events initialMonth={eventsMonth} />}
+      </div>
     </Layout>
   );
 }
@@ -45,7 +53,9 @@ function AppContent() {
 export default function App() {
   return (
     <AuthProvider>
-      <AppContent />
+      <YearProvider>
+        <AppContent />
+      </YearProvider>
     </AuthProvider>
   );
 }
