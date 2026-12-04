@@ -2,6 +2,7 @@ export interface Event {
   id: number;
   estimacion: string | null;
   cliente: string;
+  area?: 'TRADE' | 'BTL' | '' | null;
   descripcion: string | null;
   presupuesto: number;
   costo: number;

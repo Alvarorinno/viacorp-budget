@@ -2,7 +2,7 @@ import { Router } from 'express';
 import sql, { query } from '../db.js';
 import { authMiddleware } from './auth.js';
 import { normalizeCliente } from '../clientes.js';
-import { MONTHS, ensureSchema, parseYear, isMonthLocked, minEditableMonth } from '../years.js';
+import { MONTHS, ensureSchema, parseYear, isMonthLocked, minEditableMonth, AREAS, AREA_FROM_YEAR } from '../years.js';
 
 const router = Router();
 router.use(authMiddleware);
@@ -11,7 +11,7 @@ router.use(async (req, res, next) => {
   catch (err) { console.error(err); res.status(500).json({ error: 'Error del servidor' }); }
 });
 
-const DIRECTOR_FIELDS = ['estimacion', 'cliente', 'descripcion', 'presupuesto', 'costo', 'mes_evento'];
+const DIRECTOR_FIELDS = ['estimacion', 'cliente', 'descripcion', 'presupuesto', 'costo', 'mes_evento', 'area'];
 const FINANCE_FIELDS  = ['factura', 'fecha_facturacion', 'mes_facturacion', 'estado_pago'];
 
 const isDirectorLike = role => role === 'director' || role === 'eventos';
@@ -44,10 +44,12 @@ router.post('/', async (req, res) => {
   if (!cliente) return res.status(400).json({ error: 'Cliente es requerido' });
   const year = parseYear(req.body.year);
   if (isMonthLocked(year, mes_evento)) return res.status(403).json({ error: lockedMessage() });
+  const area = req.body.area || null;
+  if (area ? !AREAS.includes(area) : year >= AREA_FROM_YEAR) return res.status(400).json({ error: 'Selecciona el Área (TRADE o BTL)' });
   try {
     const rows = await sql`
-      INSERT INTO events (estimacion, cliente, descripcion, presupuesto, costo, mes_evento, year)
-      VALUES (${estimacion ?? null}, ${normalizeCliente(cliente)}, ${descripcion ?? null}, ${presupuesto || 0}, ${costo || 0}, ${mes_evento ?? null}, ${year})
+      INSERT INTO events (estimacion, cliente, descripcion, presupuesto, costo, mes_evento, year, area)
+      VALUES (${estimacion ?? null}, ${normalizeCliente(cliente)}, ${descripcion ?? null}, ${presupuesto || 0}, ${costo || 0}, ${mes_evento ?? null}, ${year}, ${area})
       RETURNING id
     `;
     const event = (await sql`SELECT *, (presupuesto - costo) as mb FROM events WHERE id = ${rows[0].id}`)[0];
@@ -72,6 +74,8 @@ router.put('/:id', async (req, res) => {
     if (req.body[field] !== undefined) updates[field] = req.body[field];
   }
   if (updates.cliente) updates.cliente = normalizeCliente(updates.cliente);
+  if (updates.area === '') updates.area = null;
+  if (updates.area && !AREAS.includes(updates.area)) return res.status(400).json({ error: 'Área no válida' });
   if (Object.keys(updates).length === 0) return res.status(400).json({ error: 'Sin campos para actualizar' });
 
   try {

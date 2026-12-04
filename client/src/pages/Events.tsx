@@ -7,6 +7,8 @@ import ClientSelect from '../components/ClientSelect';
 import { Plus, Pencil, Trash2, Check, X, Search, ChevronUp, ChevronDown, AlertCircle, Download } from 'lucide-react';
 
 const MONTHS = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
+const AREAS = ['TRADE', 'BTL'] as const;
+const AREA_FROM_YEAR = 2027;
 const fmtCLP = (n: number | null) => n != null ? `$${n.toLocaleString('es-CL')}` : '—';
 const fmtDate = (s: string | null) => {
   if (!s) return '—';
@@ -39,7 +41,7 @@ const isMonthLocked = (year: number, mes: string | null | undefined): boolean =>
 };
 
 const emptyEvent = (months: string[]): Partial<Event> => ({
-  estimacion: '', cliente: '', descripcion: '', presupuesto: 0, costo: 0,
+  estimacion: '', cliente: '', area: '', descripcion: '', presupuesto: 0, costo: 0,
   mes_evento: months[0] ?? 'Enero', factura: '', fecha_facturacion: '', mes_facturacion: '', estado_pago: ''
 });
 
@@ -48,6 +50,7 @@ type SortKey = keyof Event;
 export default function Events({ initialMonth = '' }: { initialMonth?: string }) {
   const { user } = useAuth();
   const { year } = useYear();
+  const showArea = year >= AREA_FROM_YEAR;
   const EDITABLE_MONTHS = MONTHS.filter(m => !isMonthLocked(year, m));
   const EMPTY = emptyEvent(EDITABLE_MONTHS);
   const isEventLocked = (e: Event) => isMonthLocked(year, e.mes_evento);
@@ -117,6 +120,7 @@ export default function Events({ initialMonth = '' }: { initialMonth?: string })
     const rows = filtered.map(e => ({
       'Estim.': e.estimacion ?? '',
       'Cliente': e.cliente,
+      ...(showArea ? { 'Área': e.area ?? '' } : {}),
       'Descripción': e.descripcion ?? '',
       'Mes Evento': e.mes_evento ?? '',
       'Presupuesto': e.presupuesto,
@@ -129,11 +133,14 @@ export default function Events({ initialMonth = '' }: { initialMonth?: string })
       'Estado Pago': e.estado_pago ?? '',
     }));
     const ws = XLSX.utils.json_to_sheet(rows);
-    ws['!cols'] = [8, 24, 40, 14, 14, 14, 14, 8, 14, 12, 12, 14].map(wch => ({ wch }));
+    const widths = [8, 24, 40, 14, 14, 14, 14, 8, 14, 12, 12, 14];
+    const shift = showArea ? 1 : 0; // columnas desplazadas por "Área"
+    if (showArea) widths.splice(2, 0, 10);
+    ws['!cols'] = widths.map(wch => ({ wch }));
     const range = XLSX.utils.decode_range(ws['!ref'] || 'A1');
     for (let r = 1; r <= range.e.r; r++) {
-      for (const c of [4, 5, 6]) { const cell = ws[XLSX.utils.encode_cell({ r, c })]; if (cell) cell.z = '"$"#,##0'; }
-      const pct = ws[XLSX.utils.encode_cell({ r, c: 7 })]; if (pct && typeof pct.v === 'number') pct.z = '0.0%';
+      for (const c of [4, 5, 6]) { const cell = ws[XLSX.utils.encode_cell({ r, c: c + shift })]; if (cell) cell.z = '"$"#,##0'; }
+      const pct = ws[XLSX.utils.encode_cell({ r, c: 7 + shift })]; if (pct && typeof pct.v === 'number') pct.z = '0.0%';
     }
     const wb = XLSX.utils.book_new();
     XLSX.utils.book_append_sheet(wb, ws, 'Eventos');
@@ -166,6 +173,7 @@ export default function Events({ initialMonth = '' }: { initialMonth?: string })
   const saveNew = async () => {
     setFormError('');
     if (!newData.cliente?.trim()) { setFormError('El campo Cliente es obligatorio.'); return; }
+    if (showArea && !newData.area) { setFormError('Selecciona el Área (TRADE o BTL).'); return; }
     if (!newData.presupuesto || newData.presupuesto <= 0) { setFormError('Ingresa un Presupuesto válido mayor a 0.'); return; }
     setSaving(true);
     try {
@@ -305,11 +313,22 @@ export default function Events({ initialMonth = '' }: { initialMonth?: string })
               onChange={cliente => { setNewData(p => ({ ...p, cliente })); setFormError(''); }}
               className={`text-sm border rounded-lg px-3 py-2 focus:ring-2 focus:ring-blue-400 outline-none ${formError && !newData.cliente?.trim() ? 'border-red-400 bg-red-50' : ''}`}
             />
+            {showArea && (
+              <select
+                aria-label="Área"
+                value={newData.area || ''}
+                onChange={e => { setNewData(p => ({ ...p, area: e.target.value as Event['area'] })); setFormError(''); }}
+                className={`text-sm border rounded-lg px-3 py-2 focus:ring-2 focus:ring-blue-400 outline-none bg-white ${formError && !newData.area ? 'border-red-400 bg-red-50' : ''}`}
+              >
+                <option value="">Área *</option>
+                {AREAS.map(a => <option key={a}>{a}</option>)}
+              </select>
+            )}
             <input
               placeholder="Descripción"
               value={newData.descripcion || ''}
               onChange={e => setNewData(p => ({ ...p, descripcion: e.target.value }))}
-              className="text-sm border rounded-lg px-3 py-2 focus:ring-2 focus:ring-blue-400 outline-none col-span-2"
+              className={`text-sm border rounded-lg px-3 py-2 focus:ring-2 focus:ring-blue-400 outline-none ${showArea ? '' : 'col-span-2'}`}
             />
             <input
               type="number"
@@ -369,6 +388,7 @@ export default function Events({ initialMonth = '' }: { initialMonth?: string })
               <tr>
                 <Th k="estimacion" label="Estim." />
                 <Th k="cliente" label="Cliente" />
+                {showArea && <Th k="area" label="Área" />}
                 <Th k="descripcion" label="Descripción" />
                 <Th k="mes_evento" label="Mes Evento" />
                 <Th k="presupuesto" label="Presupuesto" />
@@ -396,6 +416,16 @@ export default function Events({ initialMonth = '' }: { initialMonth?: string })
                       ? <ClientSelect clients={knownClients} value={editData.cliente ?? ''} onChange={cliente => setEditData(p => ({ ...p, cliente }))} className="w-36 text-xs border border-blue-300 rounded px-1.5 py-1 outline-none" />
                       : <span className="font-semibold text-gray-800">{e.cliente}</span>}
                   </td>
+                  {showArea && (
+                    <td className="py-2 px-3 bg-blue-50/30">
+                      {isEditing(e) && isDirector
+                        ? <select aria-label="Área" value={editData.area ?? ''} onChange={ev => setEditData(p => ({ ...p, area: ev.target.value as Event['area'] }))} className="text-xs border border-blue-300 rounded px-1 py-1 outline-none bg-white">
+                            <option value="">—</option>
+                            {AREAS.map(a => <option key={a}>{a}</option>)}
+                          </select>
+                        : <span className="text-gray-600 text-xs font-medium">{e.area || '—'}</span>}
+                    </td>
+                  )}
                   <td className="py-2 px-3 max-w-xs bg-blue-50/30">
                     {isEditing(e) && isDirector
                       ? <input value={editData.descripcion ?? ''} onChange={ev => setEditData(p => ({ ...p, descripcion: ev.target.value }))} className="w-full text-xs border border-blue-300 rounded px-1.5 py-1 outline-none" />

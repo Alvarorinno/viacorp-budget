@@ -3,10 +3,15 @@ import sql from './db.js';
 export const FIRST_YEAR = 2026;
 export const MONTHS = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
 
+// Área del evento, obligatoria desde 2027
+export const AREAS = ['TRADE', 'BTL'];
+export const AREA_FROM_YEAR = 2027;
+
 // Eventos previos a la columna "year" quedan como 2026
 let ready;
 export const ensureSchema = () => {
   ready ??= sql`ALTER TABLE events ADD COLUMN IF NOT EXISTS year INTEGER NOT NULL DEFAULT 2026`
+    .then(() => sql`ALTER TABLE events ADD COLUMN IF NOT EXISTS area TEXT`)
     .catch(err => { ready = undefined; throw err; });
   return ready;
 };
