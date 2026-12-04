@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-02T01:02:39.786Z",
+  "fecha": "2026-12-04T14:15:14.085Z",
   "events": [
     {
       "id": 93,
@@ -15,7 +15,8 @@
       "por_cobrar": null,
       "estado_pago": "SALDO X FACTURAR",
       "created_at": "2026-08-12 14:36:16",
-      "updated_at": "2026-08-12 14:36:16"
+      "updated_at": "2026-08-12 14:36:16",
+      "year": 2026
     },
     {
       "id": 94,
@@ -31,7 +32,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:16",
-      "updated_at": "2026-08-12 14:36:16"
+      "updated_at": "2026-08-12 14:36:16",
+      "year": 2026
     },
     {
       "id": 95,
@@ -47,7 +49,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:16",
-      "updated_at": "2026-08-12 14:36:16"
+      "updated_at": "2026-08-12 14:36:16",
+      "year": 2026
     },
     {
       "id": 96,
@@ -63,7 +66,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:17",
-      "updated_at": "2026-08-12 14:36:17"
+      "updated_at": "2026-08-12 14:36:17",
+      "year": 2026
     },
     {
       "id": 97,
@@ -79,7 +83,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:17",
-      "updated_at": "2026-08-12 14:36:17"
+      "updated_at": "2026-08-12 14:36:17",
+      "year": 2026
     },
     {
       "id": 98,
@@ -95,7 +100,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:17",
-      "updated_at": "2026-08-12 14:36:17"
+      "updated_at": "2026-08-12 14:36:17",
+      "year": 2026
     },
     {
       "id": 99,
@@ -111,7 +117,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:17",
-      "updated_at": "2026-08-12 14:36:17"
+      "updated_at": "2026-08-12 14:36:17",
+      "year": 2026
     },
     {
       "id": 100,
@@ -127,7 +134,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:17",
-      "updated_at": "2026-08-12 14:36:17"
+      "updated_at": "2026-08-12 14:36:17",
+      "year": 2026
     },
     {
       "id": 101,
@@ -143,7 +151,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:17",
-      "updated_at": "2026-08-12 14:36:17"
+      "updated_at": "2026-08-12 14:36:17",
+      "year": 2026
     },
     {
       "id": 102,
@@ -159,7 +168,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:17",
-      "updated_at": "2026-08-12 14:36:17"
+      "updated_at": "2026-08-12 14:36:17",
+      "year": 2026
     },
     {
       "id": 103,
@@ -175,7 +185,8 @@
       "por_cobrar": null,
       "estado_pago": "PAGADO",
       "created_at": "2026-08-12 14:36:18",
-      "updated_at": "2026-08-12 14:36:18"
+      "updated_at": "2026-08-12 14:36:18",
+      "year": 2026
     },
     {
       "id": 104,
@@ -191,7 +202,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:18",
-      "updated_at": "2026-08-12 14:36:18"
+      "updated_at": "2026-08-12 14:36:18",
+      "year": 2026
     },
     {
       "id": 105,
@@ -207,7 +219,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:18",
-      "updated_at": "2026-08-12 14:36:18"
+      "updated_at": "2026-08-12 14:36:18",
+      "year": 2026
     },
     {
       "id": 106,
@@ -223,7 +236,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:18",
-      "updated_at": "2026-08-12 14:36:18"
+      "updated_at": "2026-08-12 14:36:18",
+      "year": 2026
     },
     {
       "id": 107,
@@ -239,7 +253,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:18",
-      "updated_at": "2026-08-12 14:36:18"
+      "updated_at": "2026-08-12 14:36:18",
+      "year": 2026
     },
     {
       "id": 108,
@@ -255,7 +270,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:18",
-      "updated_at": "2026-08-12 14:36:18"
+      "updated_at": "2026-08-12 14:36:18",
+      "year": 2026
     },
     {
       "id": 109,
@@ -271,7 +287,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:18",
-      "updated_at": "2026-08-12 14:36:18"
+      "updated_at": "2026-08-12 14:36:18",
+      "year": 2026
     },
     {
       "id": 110,
@@ -287,7 +304,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:19",
-      "updated_at": "2026-08-12 14:36:19"
+      "updated_at": "2026-08-12 14:36:19",
+      "year": 2026
     },
     {
       "id": 111,
@@ -303,7 +321,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:19",
-      "updated_at": "2026-08-12 14:36:19"
+      "updated_at": "2026-08-12 14:36:19",
+      "year": 2026
     },
     {
       "id": 112,
@@ -319,7 +338,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:19",
-      "updated_at": "2026-08-12 14:36:19"
+      "updated_at": "2026-08-12 14:36:19",
+      "year": 2026
     },
     {
       "id": 113,
@@ -335,7 +355,8 @@
       "por_cobrar": null,
       "estado_pago": "PAGADO",
       "created_at": "2026-08-12 14:36:19",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 114,
@@ -351,7 +372,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:19",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 115,
@@ -367,7 +389,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:19",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 116,
@@ -383,7 +406,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:19",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 117,
@@ -399,7 +423,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:20",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 118,
@@ -415,7 +440,8 @@
       "por_cobrar": null,
       "estado_pago": "",
       "created_at": "2026-08-12 14:36:20",
-      "updated_at": "2026-12-01 11:34:41"
+      "updated_at": "2026-12-01 11:34:41",
+      "year": 2026
     },
     {
       "id": 119,
@@ -431,7 +457,8 @@
       "por_cobrar": null,
       "estado_pago": "",
       "created_at": "2026-08-12 14:36:20",
-      "updated_at": "2026-12-01 11:34:37"
+      "updated_at": "2026-12-01 11:34:37",
+      "year": 2026
     },
     {
       "id": 120,
@@ -447,7 +474,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:20",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 121,
@@ -463,7 +491,8 @@
       "por_cobrar": "3079944",
       "estado_pago": "SALDO X FACTURAR",
       "created_at": "2026-08-12 14:36:20",
-      "updated_at": "2026-08-26 19:39:58"
+      "updated_at": "2026-08-26 19:39:58",
+      "year": 2026
     },
     {
       "id": 122,
@@ -479,7 +508,8 @@
       "por_cobrar": null,
       "estado_pago": "PAGADO",
       "created_at": "2026-08-12 14:36:20",
-      "updated_at": "2026-08-12 14:36:20"
+      "updated_at": "2026-08-12 14:36:20",
+      "year": 2026
     },
     {
       "id": 123,
@@ -495,7 +525,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:20",
-      "updated_at": "2026-08-12 14:36:20"
+      "updated_at": "2026-08-12 14:36:20",
+      "year": 2026
     },
     {
       "id": 124,
@@ -511,7 +542,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:21",
-      "updated_at": "2026-08-12 14:36:21"
+      "updated_at": "2026-08-12 14:36:21",
+      "year": 2026
     },
     {
       "id": 125,
@@ -527,7 +559,8 @@
       "por_cobrar": null,
       "estado_pago": "PAGADO",
       "created_at": "2026-08-12 14:36:21",
-      "updated_at": "2026-08-12 14:36:21"
+      "updated_at": "2026-08-12 14:36:21",
+      "year": 2026
     },
     {
       "id": 126,
@@ -543,7 +576,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:21",
-      "updated_at": "2026-08-12 14:36:21"
+      "updated_at": "2026-08-12 14:36:21",
+      "year": 2026
     },
     {
       "id": 127,
@@ -559,7 +593,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:21",
-      "updated_at": "2026-08-12 14:36:21"
+      "updated_at": "2026-08-12 14:36:21",
+      "year": 2026
     },
     {
       "id": 128,
@@ -575,7 +610,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:21",
-      "updated_at": "2026-08-12 14:36:21"
+      "updated_at": "2026-08-12 14:36:21",
+      "year": 2026
     },
     {
       "id": 129,
@@ -591,7 +627,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:21",
-      "updated_at": "2026-08-12 14:36:21"
+      "updated_at": "2026-08-12 14:36:21",
+      "year": 2026
     },
     {
       "id": 130,
@@ -607,7 +644,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:21",
-      "updated_at": "2026-08-12 14:36:21"
+      "updated_at": "2026-08-12 14:36:21",
+      "year": 2026
     },
     {
       "id": 131,
@@ -623,7 +661,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:22",
-      "updated_at": "2026-08-12 14:36:22"
+      "updated_at": "2026-08-12 14:36:22",
+      "year": 2026
     },
     {
       "id": 132,
@@ -639,7 +678,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:22",
-      "updated_at": "2026-08-12 14:36:22"
+      "updated_at": "2026-08-12 14:36:22",
+      "year": 2026
     },
     {
       "id": 133,
@@ -655,7 +695,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:22",
-      "updated_at": "2026-08-12 14:36:22"
+      "updated_at": "2026-08-12 14:36:22",
+      "year": 2026
     },
     {
       "id": 134,
@@ -671,7 +712,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:22",
-      "updated_at": "2026-08-12 14:36:22"
+      "updated_at": "2026-08-12 14:36:22",
+      "year": 2026
     },
     {
       "id": 135,
@@ -687,7 +729,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:22",
-      "updated_at": "2026-08-12 14:36:22"
+      "updated_at": "2026-08-12 14:36:22",
+      "year": 2026
     },
     {
       "id": 136,
@@ -703,7 +746,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:22",
-      "updated_at": "2026-08-12 14:36:22"
+      "updated_at": "2026-08-12 14:36:22",
+      "year": 2026
     },
     {
       "id": 137,
@@ -719,7 +763,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:22",
-      "updated_at": "2026-08-12 14:36:22"
+      "updated_at": "2026-08-12 14:36:22",
+      "year": 2026
     },
     {
       "id": 138,
@@ -735,7 +780,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:23",
-      "updated_at": "2026-08-12 14:36:23"
+      "updated_at": "2026-08-12 14:36:23",
+      "year": 2026
     },
     {
       "id": 139,
@@ -751,7 +797,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:23",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 140,
@@ -767,7 +814,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:23",
-      "updated_at": "2026-08-12 14:36:23"
+      "updated_at": "2026-08-12 14:36:23",
+      "year": 2026
     },
     {
       "id": 141,
@@ -783,7 +831,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:23",
-      "updated_at": "2026-08-12 14:36:23"
+      "updated_at": "2026-08-12 14:36:23",
+      "year": 2026
     },
     {
       "id": 142,
@@ -799,7 +848,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:23",
-      "updated_at": "2026-08-12 14:36:23"
+      "updated_at": "2026-08-12 14:36:23",
+      "year": 2026
     },
     {
       "id": 143,
@@ -815,7 +865,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:23",
-      "updated_at": "2026-08-12 14:36:23"
+      "updated_at": "2026-08-12 14:36:23",
+      "year": 2026
     },
     {
       "id": 144,
@@ -831,7 +882,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:23",
-      "updated_at": "2026-08-12 14:36:23"
+      "updated_at": "2026-08-12 14:36:23",
+      "year": 2026
     },
     {
       "id": 145,
@@ -847,7 +899,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:24",
-      "updated_at": "2026-08-12 14:36:24"
+      "updated_at": "2026-08-12 14:36:24",
+      "year": 2026
     },
     {
       "id": 146,
@@ -863,7 +916,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:24",
-      "updated_at": "2026-08-12 14:36:24"
+      "updated_at": "2026-08-12 14:36:24",
+      "year": 2026
     },
     {
       "id": 147,
@@ -879,7 +933,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:24",
-      "updated_at": "2026-08-12 14:36:24"
+      "updated_at": "2026-08-12 14:36:24",
+      "year": 2026
     },
     {
       "id": 148,
@@ -895,7 +950,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:24",
-      "updated_at": "2026-08-12 14:36:24"
+      "updated_at": "2026-08-12 14:36:24",
+      "year": 2026
     },
     {
       "id": 149,
@@ -911,7 +967,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:24",
-      "updated_at": "2026-08-12 14:36:24"
+      "updated_at": "2026-08-12 14:36:24",
+      "year": 2026
     },
     {
       "id": 150,
@@ -927,7 +984,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:24",
-      "updated_at": "2026-08-12 14:36:24"
+      "updated_at": "2026-08-12 14:36:24",
+      "year": 2026
     },
     {
       "id": 151,
@@ -943,7 +1001,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:24",
-      "updated_at": "2026-08-12 14:36:24"
+      "updated_at": "2026-08-12 14:36:24",
+      "year": 2026
     },
     {
       "id": 152,
@@ -959,7 +1018,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:25",
-      "updated_at": "2026-08-12 14:36:25"
+      "updated_at": "2026-08-12 14:36:25",
+      "year": 2026
     },
     {
       "id": 153,
@@ -975,7 +1035,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:25",
-      "updated_at": "2026-08-12 14:36:25"
+      "updated_at": "2026-08-12 14:36:25",
+      "year": 2026
     },
     {
       "id": 154,
@@ -991,7 +1052,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:25",
-      "updated_at": "2026-08-12 14:36:25"
+      "updated_at": "2026-08-12 14:36:25",
+      "year": 2026
     },
     {
       "id": 155,
@@ -1007,7 +1069,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:25",
-      "updated_at": "2026-08-12 14:36:25"
+      "updated_at": "2026-08-12 14:36:25",
+      "year": 2026
     },
     {
       "id": 156,
@@ -1023,7 +1086,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:25",
-      "updated_at": "2026-08-26 20:27:28"
+      "updated_at": "2026-08-26 20:27:28",
+      "year": 2026
     },
     {
       "id": 157,
@@ -1039,7 +1103,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:25",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 158,
@@ -1055,7 +1120,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:25",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 159,
@@ -1071,7 +1137,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:26",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 160,
@@ -1087,7 +1154,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:26",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 161,
@@ -1103,7 +1171,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:26",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 162,
@@ -1119,7 +1188,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:26",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 163,
@@ -1135,7 +1205,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:26",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 164,
@@ -1151,7 +1222,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:26",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 165,
@@ -1167,7 +1239,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:26",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 166,
@@ -1183,7 +1256,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:27",
-      "updated_at": "2026-09-09 16:30:52"
+      "updated_at": "2026-09-09 16:30:52",
+      "year": 2026
     },
     {
       "id": 167,
@@ -1199,7 +1273,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:27",
-      "updated_at": "2026-08-12 14:36:27"
+      "updated_at": "2026-08-12 14:36:27",
+      "year": 2026
     },
     {
       "id": 168,
@@ -1215,7 +1290,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:27",
-      "updated_at": "2026-08-12 14:36:27"
+      "updated_at": "2026-08-12 14:36:27",
+      "year": 2026
     },
     {
       "id": 169,
@@ -1231,7 +1307,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:27",
-      "updated_at": "2026-08-12 14:36:27"
+      "updated_at": "2026-08-12 14:36:27",
+      "year": 2026
     },
     {
       "id": 170,
@@ -1247,7 +1324,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:27",
-      "updated_at": "2026-08-12 14:36:27"
+      "updated_at": "2026-08-12 14:36:27",
+      "year": 2026
     },
     {
       "id": 171,
@@ -1263,7 +1341,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:27",
-      "updated_at": "2026-08-12 14:36:27"
+      "updated_at": "2026-08-12 14:36:27",
+      "year": 2026
     },
     {
       "id": 172,
@@ -1279,7 +1358,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:27",
-      "updated_at": "2026-08-12 14:36:27"
+      "updated_at": "2026-08-12 14:36:27",
+      "year": 2026
     },
     {
       "id": 173,
@@ -1295,7 +1375,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:28",
-      "updated_at": "2026-08-12 14:36:28"
+      "updated_at": "2026-08-12 14:36:28",
+      "year": 2026
     },
     {
       "id": 174,
@@ -1311,7 +1392,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:28",
-      "updated_at": "2026-08-12 14:36:28"
+      "updated_at": "2026-08-12 14:36:28",
+      "year": 2026
     },
     {
       "id": 175,
@@ -1327,7 +1409,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:28",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 176,
@@ -1343,7 +1426,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:28",
-      "updated_at": "2026-08-12 14:36:28"
+      "updated_at": "2026-08-12 14:36:28",
+      "year": 2026
     },
     {
       "id": 177,
@@ -1359,7 +1443,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:28",
-      "updated_at": "2026-08-12 14:36:28"
+      "updated_at": "2026-08-12 14:36:28",
+      "year": 2026
     },
     {
       "id": 178,
@@ -1375,7 +1460,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:28",
-      "updated_at": "2026-08-12 14:36:28"
+      "updated_at": "2026-08-12 14:36:28",
+      "year": 2026
     },
     {
       "id": 179,
@@ -1391,7 +1477,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:28",
-      "updated_at": "2026-08-12 14:36:28"
+      "updated_at": "2026-08-12 14:36:28",
+      "year": 2026
     },
     {
       "id": 180,
@@ -1407,7 +1494,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:29",
-      "updated_at": "2026-08-12 14:36:29"
+      "updated_at": "2026-08-12 14:36:29",
+      "year": 2026
     },
     {
       "id": 181,
@@ -1423,7 +1511,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:29",
-      "updated_at": "2026-08-12 14:36:29"
+      "updated_at": "2026-08-12 14:36:29",
+      "year": 2026
     },
     {
       "id": 182,
@@ -1439,7 +1528,8 @@
       "por_cobrar": null,
       "estado_pago": "PAGADO",
       "created_at": "2026-08-12 14:36:29",
-      "updated_at": "2026-08-12 14:36:29"
+      "updated_at": "2026-08-12 14:36:29",
+      "year": 2026
     },
     {
       "id": 183,
@@ -1455,7 +1545,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:29",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 184,
@@ -1471,7 +1562,8 @@
       "por_cobrar": null,
       "estado_pago": "PAGADO",
       "created_at": "2026-08-12 14:36:29",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 185,
@@ -1487,7 +1579,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:29",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 186,
@@ -1503,7 +1596,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:29",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 187,
@@ -1519,7 +1613,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:30",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 188,
@@ -1535,7 +1630,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:30",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 189,
@@ -1551,7 +1647,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:30",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 190,
@@ -1567,7 +1664,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:30",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 191,
@@ -1583,7 +1681,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:30",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 192,
@@ -1599,7 +1698,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:30",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 193,
@@ -1615,7 +1715,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:30",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 194,
@@ -1631,7 +1732,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:31",
-      "updated_at": "2026-08-12 14:36:31"
+      "updated_at": "2026-08-12 14:36:31",
+      "year": 2026
     },
     {
       "id": 195,
@@ -1647,7 +1749,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:31",
-      "updated_at": "2026-08-12 14:36:31"
+      "updated_at": "2026-08-12 14:36:31",
+      "year": 2026
     },
     {
       "id": 196,
@@ -1663,7 +1766,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:31",
-      "updated_at": "2026-10-08 21:05:33"
+      "updated_at": "2026-10-08 21:05:33",
+      "year": 2026
     },
     {
       "id": 197,
@@ -1679,7 +1783,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:31",
-      "updated_at": "2026-08-12 14:36:31"
+      "updated_at": "2026-08-12 14:36:31",
+      "year": 2026
     },
     {
       "id": 198,
@@ -1695,7 +1800,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:31",
-      "updated_at": "2026-08-12 14:36:31"
+      "updated_at": "2026-08-12 14:36:31",
+      "year": 2026
     },
     {
       "id": 199,
@@ -1711,7 +1817,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:31",
-      "updated_at": "2026-08-12 14:36:31"
+      "updated_at": "2026-08-12 14:36:31",
+      "year": 2026
     },
     {
       "id": 200,
@@ -1727,7 +1834,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:31",
-      "updated_at": "2026-08-12 14:36:31"
+      "updated_at": "2026-08-12 14:36:31",
+      "year": 2026
     },
     {
       "id": 201,
@@ -1743,7 +1851,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:32",
-      "updated_at": "2026-08-12 14:36:32"
+      "updated_at": "2026-08-12 14:36:32",
+      "year": 2026
     },
     {
       "id": 202,
@@ -1759,7 +1868,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:32",
-      "updated_at": "2026-08-12 14:36:32"
+      "updated_at": "2026-08-12 14:36:32",
+      "year": 2026
     },
     {
       "id": 203,
@@ -1775,7 +1885,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:32",
-      "updated_at": "2026-08-12 14:36:32"
+      "updated_at": "2026-08-12 14:36:32",
+      "year": 2026
     },
     {
       "id": 204,
@@ -1791,7 +1902,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:32",
-      "updated_at": "2026-08-12 14:36:32"
+      "updated_at": "2026-08-12 14:36:32",
+      "year": 2026
     },
     {
       "id": 205,
@@ -1807,7 +1919,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:32",
-      "updated_at": "2026-08-12 14:36:32"
+      "updated_at": "2026-08-12 14:36:32",
+      "year": 2026
     },
     {
       "id": 206,
@@ -1823,7 +1936,8 @@
       "por_cobrar": null,
       "estado_pago": "SALDO X FACTURAR",
       "created_at": "2026-08-12 14:36:32",
-      "updated_at": "2026-08-12 14:36:32"
+      "updated_at": "2026-08-12 14:36:32",
+      "year": 2026
     },
     {
       "id": 207,
@@ -1839,7 +1953,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:32",
-      "updated_at": "2026-08-12 14:36:32"
+      "updated_at": "2026-08-12 14:36:32",
+      "year": 2026
     },
     {
       "id": 208,
@@ -1855,7 +1970,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:33",
-      "updated_at": "2026-08-12 14:36:33"
+      "updated_at": "2026-08-12 14:36:33",
+      "year": 2026
     },
     {
       "id": 209,
@@ -1871,7 +1987,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:33",
-      "updated_at": "2026-08-12 14:36:33"
+      "updated_at": "2026-08-12 14:36:33",
+      "year": 2026
     },
     {
       "id": 210,
@@ -1887,7 +2004,8 @@
       "por_cobrar": null,
       "estado_pago": "PAGADO",
       "created_at": "2026-08-12 14:36:33",
-      "updated_at": "2026-08-12 14:36:33"
+      "updated_at": "2026-08-12 14:36:33",
+      "year": 2026
     },
     {
       "id": 211,
@@ -1903,7 +2021,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:33",
-      "updated_at": "2026-08-12 14:36:33"
+      "updated_at": "2026-08-12 14:36:33",
+      "year": 2026
     },
     {
       "id": 212,
@@ -1919,7 +2038,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:33",
-      "updated_at": "2026-08-12 14:36:33"
+      "updated_at": "2026-08-12 14:36:33",
+      "year": 2026
     },
     {
       "id": 213,
@@ -1935,7 +2055,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:33",
-      "updated_at": "2026-08-12 14:36:33"
+      "updated_at": "2026-08-12 14:36:33",
+      "year": 2026
     },
     {
       "id": 214,
@@ -1951,7 +2072,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:33",
-      "updated_at": "2026-08-12 14:36:33"
+      "updated_at": "2026-08-12 14:36:33",
+      "year": 2026
     },
     {
       "id": 215,
@@ -1967,7 +2089,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:34",
-      "updated_at": "2026-08-12 14:36:34"
+      "updated_at": "2026-08-12 14:36:34",
+      "year": 2026
     },
     {
       "id": 216,
@@ -1983,7 +2106,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:34",
-      "updated_at": "2026-11-23 17:04:37"
+      "updated_at": "2026-11-23 17:04:37",
+      "year": 2026
     },
     {
       "id": 217,
@@ -1999,7 +2123,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:34",
-      "updated_at": "2026-08-12 14:36:34"
+      "updated_at": "2026-08-12 14:36:34",
+      "year": 2026
     },
     {
       "id": 218,
@@ -2015,7 +2140,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:34",
-      "updated_at": "2026-08-12 14:36:34"
+      "updated_at": "2026-08-12 14:36:34",
+      "year": 2026
     },
     {
       "id": 219,
@@ -2031,7 +2157,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:34",
-      "updated_at": "2026-08-12 14:36:34"
+      "updated_at": "2026-08-12 14:36:34",
+      "year": 2026
     },
     {
       "id": 220,
@@ -2047,7 +2174,8 @@
       "por_cobrar": null,
       "estado_pago": "PAGADO",
       "created_at": "2026-08-12 14:36:34",
-      "updated_at": "2026-08-12 14:36:34"
+      "updated_at": "2026-08-12 14:36:34",
+      "year": 2026
     },
     {
       "id": 221,
@@ -2063,7 +2191,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:34",
-      "updated_at": "2026-08-12 14:36:34"
+      "updated_at": "2026-08-12 14:36:34",
+      "year": 2026
     },
     {
       "id": 222,
@@ -2079,7 +2208,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:35",
-      "updated_at": "2026-08-12 14:36:35"
+      "updated_at": "2026-08-12 14:36:35",
+      "year": 2026
     },
     {
       "id": 223,
@@ -2095,7 +2225,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:35",
-      "updated_at": "2026-08-12 14:36:35"
+      "updated_at": "2026-08-12 14:36:35",
+      "year": 2026
     },
     {
       "id": 224,
@@ -2111,7 +2242,8 @@
       "por_cobrar": null,
       "estado_pago": "SALDO X FACTURAR",
       "created_at": "2026-08-12 14:36:35",
-      "updated_at": "2026-11-26 15:02:00"
+      "updated_at": "2026-11-26 15:02:00",
+      "year": 2026
     },
     {
       "id": 225,
@@ -2127,7 +2259,8 @@
       "por_cobrar": null,
       "estado_pago": "PAGADO",
       "created_at": "2026-08-12 14:36:35",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 226,
@@ -2143,7 +2276,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:35",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 228,
@@ -2159,7 +2293,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-12 14:36:35",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 229,
@@ -2175,7 +2310,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-12 14:36:36",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 230,
@@ -2191,7 +2327,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-18 18:51:39",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 231,
@@ -2207,7 +2344,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-18 18:53:01",
-      "updated_at": "2026-12-01 11:28:47"
+      "updated_at": "2026-12-01 11:28:47",
+      "year": 2026
     },
     {
       "id": 232,
@@ -2223,7 +2361,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-18 18:54:22",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 233,
@@ -2239,7 +2378,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-18 18:55:52",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 234,
@@ -2255,7 +2395,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-18 18:59:14",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 235,
@@ -2271,7 +2412,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-18 19:05:38",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 236,
@@ -2287,7 +2429,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-18 19:16:07",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 237,
@@ -2303,7 +2446,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-26 17:33:08",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 238,
@@ -2319,7 +2463,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-26 17:34:14",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 239,
@@ -2335,7 +2480,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-26 17:35:25",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 240,
@@ -2351,7 +2497,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-26 17:36:36",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 241,
@@ -2367,7 +2514,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-26 17:38:50",
-      "updated_at": "2026-10-27 00:16:21"
+      "updated_at": "2026-10-27 00:16:21",
+      "year": 2026
     },
     {
       "id": 242,
@@ -2383,7 +2531,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-26 17:40:17",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 243,
@@ -2399,7 +2548,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-26 17:41:58",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 244,
@@ -2415,7 +2565,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-26 17:43:12",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 245,
@@ -2431,7 +2582,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-26 17:44:17",
-      "updated_at": "2026-11-26 15:02:00"
+      "updated_at": "2026-11-26 15:02:00",
+      "year": 2026
     },
     {
       "id": 246,
@@ -2447,7 +2599,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-26 17:50:50",
-      "updated_at": "2026-10-22 19:15:50"
+      "updated_at": "2026-10-22 19:15:50",
+      "year": 2026
     },
     {
       "id": 247,
@@ -2463,7 +2616,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-26 17:52:32",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 248,
@@ -2479,7 +2633,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-26 17:54:34",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 249,
@@ -2495,7 +2650,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-26 18:17:11",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 251,
@@ -2511,7 +2667,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-31 16:57:14",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 252,
@@ -2527,7 +2684,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-08-31 16:58:21",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 253,
@@ -2543,7 +2701,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-08-31 17:03:36",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 254,
@@ -2559,7 +2718,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-09-03 21:24:51",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 255,
@@ -2575,7 +2735,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-09-03 21:28:36",
-      "updated_at": "2026-09-16 12:21:19"
+      "updated_at": "2026-09-16 12:21:19",
+      "year": 2026
     },
     {
       "id": 256,
@@ -2591,7 +2752,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-09-03 21:49:41",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 257,
@@ -2607,7 +2769,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-09-03 21:53:39",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 258,
@@ -2623,7 +2786,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-09-03 21:55:00",
-      "updated_at": "2026-11-26 15:02:00"
+      "updated_at": "2026-11-26 15:02:00",
+      "year": 2026
     },
     {
       "id": 259,
@@ -2639,7 +2803,8 @@
       "por_cobrar": null,
       "estado_pago": "",
       "created_at": "2026-09-03 21:56:53",
-      "updated_at": "2026-12-01 11:35:23"
+      "updated_at": "2026-12-01 11:35:23",
+      "year": 2026
     },
     {
       "id": 260,
@@ -2655,7 +2820,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-09-15 15:32:19",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 261,
@@ -2671,7 +2837,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-09-15 15:34:15",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 262,
@@ -2687,7 +2854,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-09-15 15:35:21",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 263,
@@ -2703,7 +2871,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-09-15 15:37:10",
-      "updated_at": "2026-11-26 15:02:00"
+      "updated_at": "2026-11-26 15:02:00",
+      "year": 2026
     },
     {
       "id": 264,
@@ -2719,7 +2888,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-09-15 15:38:37",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 265,
@@ -2735,7 +2905,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-09-15 15:40:42",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 266,
@@ -2751,7 +2922,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-09-28 21:20:59",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 267,
@@ -2767,7 +2939,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-09-28 21:22:22",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 268,
@@ -2783,7 +2956,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-09-28 21:23:48",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 269,
@@ -2799,7 +2973,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-09-28 21:24:48",
-      "updated_at": "2026-11-26 15:02:00"
+      "updated_at": "2026-11-26 15:02:00",
+      "year": 2026
     },
     {
       "id": 270,
@@ -2815,7 +2990,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-09-28 21:27:16",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 271,
@@ -2831,7 +3007,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-09-28 21:29:36",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 272,
@@ -2847,7 +3024,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-09-28 21:36:51",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 273,
@@ -2863,7 +3041,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-09-28 21:37:44",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 275,
@@ -2879,7 +3058,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-09-28 21:40:43",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 276,
@@ -2895,7 +3075,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-09-28 21:42:06",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 277,
@@ -2911,7 +3092,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-09-28 21:46:13",
-      "updated_at": "2026-11-26 15:14:57"
+      "updated_at": "2026-11-26 15:14:57",
+      "year": 2026
     },
     {
       "id": 278,
@@ -2927,7 +3109,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-10-05 19:34:55",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 279,
@@ -2943,7 +3126,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-10-05 19:36:41",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 280,
@@ -2959,7 +3143,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-10-05 19:40:18",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 281,
@@ -2975,7 +3160,8 @@
       "por_cobrar": null,
       "estado_pago": "PAGADO",
       "created_at": "2026-10-05 19:41:57",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 282,
@@ -2991,7 +3177,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-10-05 19:44:09",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 283,
@@ -3007,7 +3194,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-10-05 19:47:00",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 284,
@@ -3023,7 +3211,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-10-08 17:36:05",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 285,
@@ -3039,7 +3228,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-10-08 17:39:07",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 286,
@@ -3055,7 +3245,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-10-12 23:41:17",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 287,
@@ -3071,7 +3262,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-10-13 14:54:12",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 288,
@@ -3087,7 +3279,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-10-13 14:55:37",
-      "updated_at": "2026-10-26 18:44:43"
+      "updated_at": "2026-10-26 18:44:43",
+      "year": 2026
     },
     {
       "id": 289,
@@ -3103,7 +3296,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-10-13 15:10:03",
-      "updated_at": "2026-10-26 18:48:16"
+      "updated_at": "2026-10-26 18:48:16",
+      "year": 2026
     },
     {
       "id": 290,
@@ -3119,7 +3313,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-10-13 15:13:52",
-      "updated_at": "2026-10-16 17:38:10"
+      "updated_at": "2026-10-16 17:38:10",
+      "year": 2026
     },
     {
       "id": 291,
@@ -3135,7 +3330,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-10-13 15:15:05",
-      "updated_at": "2026-10-26 18:43:29"
+      "updated_at": "2026-10-26 18:43:29",
+      "year": 2026
     },
     {
       "id": 292,
@@ -3151,7 +3347,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-10-20 15:37:36",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 293,
@@ -3167,7 +3364,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-10-20 15:38:27",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 294,
@@ -3183,7 +3381,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-10-20 15:39:26",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 295,
@@ -3199,7 +3398,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-10-20 15:40:11",
-      "updated_at": "2026-12-01 11:29:07"
+      "updated_at": "2026-12-01 11:29:07",
+      "year": 2026
     },
     {
       "id": 296,
@@ -3215,7 +3415,8 @@
       "por_cobrar": null,
       "estado_pago": "PAGADO",
       "created_at": "2026-10-20 15:41:04",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 297,
@@ -3231,7 +3432,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-10-20 15:41:46",
-      "updated_at": "2026-11-26 15:39:04"
+      "updated_at": "2026-11-26 15:39:04",
+      "year": 2026
     },
     {
       "id": 298,
@@ -3247,7 +3449,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-10-22 16:21:27",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 299,
@@ -3263,7 +3466,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-10-22 16:22:12",
-      "updated_at": "2026-11-26 14:39:16"
+      "updated_at": "2026-11-26 14:39:16",
+      "year": 2026
     },
     {
       "id": 300,
@@ -3279,7 +3483,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-10-22 16:23:00",
-      "updated_at": "2026-11-18 13:28:13"
+      "updated_at": "2026-11-18 13:28:13",
+      "year": 2026
     },
     {
       "id": 301,
@@ -3295,7 +3500,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-10-22 16:28:26",
-      "updated_at": "2026-11-26 15:38:50"
+      "updated_at": "2026-11-26 15:38:50",
+      "year": 2026
     },
     {
       "id": 302,
@@ -3311,7 +3517,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-10-26 13:41:39",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 303,
@@ -3327,7 +3534,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-10-26 13:43:17",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 304,
@@ -3343,7 +3551,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-10-26 13:44:28",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 305,
@@ -3359,7 +3568,8 @@
       "por_cobrar": null,
       "estado_pago": "PAGADO",
       "created_at": "2026-10-29 14:46:02",
-      "updated_at": "2026-11-11 20:28:28"
+      "updated_at": "2026-11-11 20:28:28",
+      "year": 2026
     },
     {
       "id": 306,
@@ -3375,7 +3585,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-10-29 14:47:07",
-      "updated_at": "2026-12-01 11:29:20"
+      "updated_at": "2026-12-01 11:29:20",
+      "year": 2026
     },
     {
       "id": 307,
@@ -3391,7 +3602,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-10-29 14:47:52",
-      "updated_at": "2026-11-26 14:32:32"
+      "updated_at": "2026-11-26 14:32:32",
+      "year": 2026
     },
     {
       "id": 308,
@@ -3407,7 +3619,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-10-29 14:48:35",
-      "updated_at": "2026-11-26 14:44:51"
+      "updated_at": "2026-11-26 14:44:51",
+      "year": 2026
     },
     {
       "id": 310,
@@ -3423,7 +3636,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-10-29 14:50:56",
-      "updated_at": "2026-11-23 17:20:23"
+      "updated_at": "2026-11-23 17:20:23",
+      "year": 2026
     },
     {
       "id": 311,
@@ -3439,7 +3653,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-10-29 14:52:52",
-      "updated_at": "2026-11-11 20:32:59"
+      "updated_at": "2026-11-11 20:32:59",
+      "year": 2026
     },
     {
       "id": 312,
@@ -3455,7 +3670,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-11-02 15:58:13",
-      "updated_at": "2026-11-11 20:32:40"
+      "updated_at": "2026-11-11 20:32:40",
+      "year": 2026
     },
     {
       "id": 313,
@@ -3471,7 +3687,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-11-02 16:00:08",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 314,
@@ -3487,7 +3704,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-11-02 16:08:46",
-      "updated_at": "2026-11-11 20:29:05"
+      "updated_at": "2026-11-11 20:29:05",
+      "year": 2026
     },
     {
       "id": 315,
@@ -3503,7 +3721,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-02 16:09:50",
-      "updated_at": "2026-11-02 16:09:50"
+      "updated_at": "2026-11-02 16:09:50",
+      "year": 2026
     },
     {
       "id": 316,
@@ -3519,7 +3738,8 @@
       "por_cobrar": null,
       "estado_pago": "",
       "created_at": "2026-11-03 23:48:16",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 317,
@@ -3535,7 +3755,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-03 23:50:21",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 318,
@@ -3551,7 +3772,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-04 15:27:48",
-      "updated_at": "2026-11-04 15:27:48"
+      "updated_at": "2026-11-04 15:27:48",
+      "year": 2026
     },
     {
       "id": 319,
@@ -3567,7 +3789,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-04 15:28:28",
-      "updated_at": "2026-11-26 14:39:24"
+      "updated_at": "2026-11-26 14:39:24",
+      "year": 2026
     },
     {
       "id": 320,
@@ -3583,7 +3806,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-04 15:29:11",
-      "updated_at": "2026-11-26 14:39:33"
+      "updated_at": "2026-11-26 14:39:33",
+      "year": 2026
     },
     {
       "id": 321,
@@ -3599,7 +3823,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-04 15:29:56",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 322,
@@ -3615,7 +3840,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-04 15:30:35",
-      "updated_at": "2026-12-01 11:31:43"
+      "updated_at": "2026-12-01 11:31:43",
+      "year": 2026
     },
     {
       "id": 323,
@@ -3631,7 +3857,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-11-04 18:36:00",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 324,
@@ -3647,7 +3874,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-11 15:46:56",
-      "updated_at": "2026-12-01 12:09:39"
+      "updated_at": "2026-12-01 12:09:39",
+      "year": 2026
     },
     {
       "id": 325,
@@ -3663,7 +3891,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-11 15:48:10",
-      "updated_at": "2026-11-26 14:27:10"
+      "updated_at": "2026-11-26 14:27:10",
+      "year": 2026
     },
     {
       "id": 326,
@@ -3679,7 +3908,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-11-11 15:48:44",
-      "updated_at": "2026-11-11 20:28:01"
+      "updated_at": "2026-11-11 20:28:01",
+      "year": 2026
     },
     {
       "id": 327,
@@ -3695,7 +3925,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-11 15:49:28",
-      "updated_at": "2026-11-23 17:21:05"
+      "updated_at": "2026-11-23 17:21:05",
+      "year": 2026
     },
     {
       "id": 328,
@@ -3711,7 +3942,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-11 15:51:24",
-      "updated_at": "2026-11-20 23:30:00"
+      "updated_at": "2026-11-20 23:30:00",
+      "year": 2026
     },
     {
       "id": 329,
@@ -3727,7 +3959,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-11 15:52:38",
-      "updated_at": "2026-11-11 15:52:38"
+      "updated_at": "2026-11-11 15:52:38",
+      "year": 2026
     },
     {
       "id": 330,
@@ -3743,7 +3976,8 @@
       "por_cobrar": null,
       "estado_pago": "PENDIENTE",
       "created_at": "2026-11-11 15:53:37",
-      "updated_at": "2026-11-16 17:55:30"
+      "updated_at": "2026-11-16 17:55:30",
+      "year": 2026
     },
     {
       "id": 331,
@@ -3759,7 +3993,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-11 16:30:28",
-      "updated_at": "2026-11-12 22:56:34"
+      "updated_at": "2026-11-12 22:56:34",
+      "year": 2026
     },
     {
       "id": 332,
@@ -3775,7 +4010,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-11 16:32:41",
-      "updated_at": "2026-11-11 16:32:41"
+      "updated_at": "2026-11-11 16:32:41",
+      "year": 2026
     },
     {
       "id": 333,
@@ -3791,7 +4027,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-12 22:52:28",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 334,
@@ -3807,7 +4044,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-12 22:53:46",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 335,
@@ -3823,7 +4061,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:09:39",
-      "updated_at": "2026-11-26 14:32:47"
+      "updated_at": "2026-11-26 14:32:47",
+      "year": 2026
     },
     {
       "id": 336,
@@ -3839,7 +4078,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:12:26",
-      "updated_at": "2026-11-26 14:45:46"
+      "updated_at": "2026-11-26 14:45:46",
+      "year": 2026
     },
     {
       "id": 337,
@@ -3855,7 +4095,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:14:33",
-      "updated_at": "2026-11-23 19:30:53"
+      "updated_at": "2026-11-23 19:30:53",
+      "year": 2026
     },
     {
       "id": 338,
@@ -3871,7 +4112,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:15:06",
-      "updated_at": "2026-11-26 14:25:37"
+      "updated_at": "2026-11-26 14:25:37",
+      "year": 2026
     },
     {
       "id": 339,
@@ -3887,7 +4129,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:15:44",
-      "updated_at": "2026-11-20 23:15:44"
+      "updated_at": "2026-11-20 23:15:44",
+      "year": 2026
     },
     {
       "id": 340,
@@ -3903,7 +4146,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:16:25",
-      "updated_at": "2026-12-01 11:27:43"
+      "updated_at": "2026-12-01 11:27:43",
+      "year": 2026
     },
     {
       "id": 341,
@@ -3919,7 +4163,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:17:12",
-      "updated_at": "2026-11-23 22:56:18"
+      "updated_at": "2026-11-23 22:56:18",
+      "year": 2026
     },
     {
       "id": 342,
@@ -3935,7 +4180,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:17:48",
-      "updated_at": "2026-11-20 23:17:48"
+      "updated_at": "2026-11-20 23:17:48",
+      "year": 2026
     },
     {
       "id": 343,
@@ -3951,7 +4197,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:18:19",
-      "updated_at": "2026-11-26 14:24:35"
+      "updated_at": "2026-11-26 14:24:35",
+      "year": 2026
     },
     {
       "id": 344,
@@ -3967,7 +4214,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:19:04",
-      "updated_at": "2026-12-01 11:37:36"
+      "updated_at": "2026-12-01 11:37:36",
+      "year": 2026
     },
     {
       "id": 345,
@@ -3983,7 +4231,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:19:35",
-      "updated_at": "2026-11-20 23:19:35"
+      "updated_at": "2026-11-20 23:19:35",
+      "year": 2026
     },
     {
       "id": 346,
@@ -3999,7 +4248,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:20:17",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 347,
@@ -4015,7 +4265,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:20:49",
-      "updated_at": "2026-11-26 14:28:15"
+      "updated_at": "2026-11-26 14:28:15",
+      "year": 2026
     },
     {
       "id": 348,
@@ -4031,7 +4282,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:21:38",
-      "updated_at": "2026-11-26 17:18:23"
+      "updated_at": "2026-11-26 17:18:23",
+      "year": 2026
     },
     {
       "id": 349,
@@ -4047,7 +4299,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:22:23",
-      "updated_at": "2026-11-20 23:22:23"
+      "updated_at": "2026-11-20 23:22:23",
+      "year": 2026
     },
     {
       "id": 350,
@@ -4063,7 +4316,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:22:52",
-      "updated_at": "2026-11-20 23:22:52"
+      "updated_at": "2026-11-20 23:22:52",
+      "year": 2026
     },
     {
       "id": 351,
@@ -4079,7 +4333,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:23:26",
-      "updated_at": "2026-11-20 23:23:26"
+      "updated_at": "2026-11-20 23:23:26",
+      "year": 2026
     },
     {
       "id": 352,
@@ -4095,7 +4350,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:23:56",
-      "updated_at": "2026-12-01 11:38:07"
+      "updated_at": "2026-12-01 11:38:07",
+      "year": 2026
     },
     {
       "id": 354,
@@ -4111,7 +4367,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-23 19:20:18",
-      "updated_at": "2026-11-23 19:20:18"
+      "updated_at": "2026-11-23 19:20:18",
+      "year": 2026
     },
     {
       "id": 355,
@@ -4127,7 +4384,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-23 19:22:02",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 356,
@@ -4143,7 +4401,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-23 19:23:41",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 357,
@@ -4159,7 +4418,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-23 19:25:20",
-      "updated_at": "2026-11-26 15:02:00"
+      "updated_at": "2026-11-26 15:02:00",
+      "year": 2026
     },
     {
       "id": 358,
@@ -4175,7 +4435,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-23 19:26:54",
-      "updated_at": "2026-11-26 15:16:11"
+      "updated_at": "2026-11-26 15:16:11",
+      "year": 2026
     },
     {
       "id": 359,
@@ -4191,7 +4452,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-26 14:38:28",
-      "updated_at": "2026-11-26 14:38:39"
+      "updated_at": "2026-11-26 14:38:39",
+      "year": 2026
     },
     {
       "id": 360,
@@ -4207,7 +4469,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-26 14:39:38",
-      "updated_at": "2026-11-26 14:39:38"
+      "updated_at": "2026-11-26 14:39:38",
+      "year": 2026
     },
     {
       "id": 361,
@@ -4223,7 +4486,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-26 14:40:24",
-      "updated_at": "2026-11-26 14:54:20"
+      "updated_at": "2026-11-26 14:54:20",
+      "year": 2026
     },
     {
       "id": 362,
@@ -4239,7 +4503,8 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-26 14:41:35",
-      "updated_at": "2026-11-26 14:41:35"
+      "updated_at": "2026-11-26 14:41:35",
+      "year": 2026
     }
   ],
   "users": [
