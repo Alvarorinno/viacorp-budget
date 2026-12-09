@@ -30,6 +30,17 @@ export const minEditableMonth = () => {
   return { year: d.getFullYear(), month: d.getMonth() };
 };
 
+// Desbloqueo temporal: el usuario puede editar todos los eventos de ese año hasta la hora indicada.
+// Vence solo, sin necesidad de volver a publicar.
+const TEMP_UNLOCKS = {
+  alejandra: { year: 2026, until: '2026-12-10T14:15:00-03:00' },
+};
+
+export const tempUnlockFor = user => {
+  const u = TEMP_UNLOCKS[user?.username];
+  return u && Date.now() < Date.parse(u.until) ? u : null;
+};
+
 export const isMonthLocked = (year, mes) => {
   const idx = MONTHS.indexOf(mes);
   if (idx === -1) return false;

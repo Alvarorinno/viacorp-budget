@@ -19,6 +19,11 @@ export const getEvents = async (year: number): Promise<Event[]> => {
   return data;
 };
 
+export const getTempUnlock = async (): Promise<{ year?: number; until?: string }> => {
+  const { data } = await api.get('/events/unlock');
+  return data;
+};
+
 export const getClients = async (): Promise<string[]> => {
   const { data } = await api.get('/events/clients');
   return data;

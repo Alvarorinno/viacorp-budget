@@ -2,7 +2,7 @@ import { Router } from 'express';
 import sql, { query } from '../db.js';
 import { authMiddleware } from './auth.js';
 import { normalizeCliente } from '../clientes.js';
-import { MONTHS, ensureSchema, parseYear, isMonthLocked, minEditableMonth, AREAS, AREA_FROM_YEAR } from '../years.js';
+import { MONTHS, ensureSchema, parseYear, isMonthLocked, minEditableMonth, AREAS, AREA_FROM_YEAR, tempUnlockFor } from '../years.js';
 
 const router = Router();
 router.use(authMiddleware);
@@ -28,6 +28,12 @@ router.get('/', async (req, res) => {
     const events = await sql`SELECT *, (presupuesto - costo) as mb FROM events WHERE year = ${parseYear(req.query.year)} ORDER BY mes_evento, id`;
     res.json(events.map(toObj));
   } catch (err) { console.error(err); res.status(500).json({ error: 'Error del servidor' }); }
+});
+
+// Desbloqueo temporal vigente para el usuario (la pantalla lo usa para mostrar el lápiz de editar)
+router.get('/unlock', (req, res) => {
+  const u = tempUnlockFor(req.user);
+  res.json(u ? { year: u.year, until: u.until } : {});
 });
 
 // Lista de clientes común a todos los años
@@ -64,7 +70,9 @@ router.put('/:id', async (req, res) => {
   if (req.user.role === 'viewer') return res.status(403).json({ error: 'Sin permiso para editar' });
 
   // Bloqueo temporal: directores no pueden editar meses cerrados (antes del mes anterior al actual)
-  if (isDirectorLike(req.user.role) && isMonthLocked(existing.year, existing.mes_evento)) {
+  const unlock = tempUnlockFor(req.user);
+  const unlocked = unlock && unlock.year === existing.year;
+  if (isDirectorLike(req.user.role) && !unlocked && isMonthLocked(existing.year, existing.mes_evento)) {
     return res.status(403).json({ error: lockedMessage() });
   }
 

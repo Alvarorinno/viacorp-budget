@@ -1,5 +1,5 @@
 import { useEffect, useState, useMemo } from 'react';
-import { getEvents, getClients, updateEvent, createEvent, deleteEvent } from '../api';
+import { getEvents, getClients, getTempUnlock, updateEvent, createEvent, deleteEvent } from '../api';
 import { useAuth } from '../context/AuthContext';
 import { useYear } from '../context/YearContext';
 import type { Event } from '../types';
@@ -54,6 +54,10 @@ export default function Events({ initialMonth = '' }: { initialMonth?: string })
   const EDITABLE_MONTHS = MONTHS.filter(m => !isMonthLocked(year, m));
   const EMPTY = emptyEvent(EDITABLE_MONTHS);
   const isEventLocked = (e: Event) => isMonthLocked(year, e.mes_evento);
+  // Desbloqueo temporal: permite editar (no borrar) eventos de meses cerrados mientras esté vigente
+  const [unlock, setUnlock] = useState<{ year?: number; until?: string }>({});
+  const unlockActive = unlock.year === year && !!unlock.until && Date.now() < Date.parse(unlock.until);
+  const isEditBlocked = (e: Event) => isEventLocked(e) && !unlockActive;
   const [allClients, setAllClients] = useState<string[]>([]);
   const [events, setEvents] = useState<Event[]>([]);
   const [loading, setLoading] = useState(true);
@@ -81,7 +85,7 @@ export default function Events({ initialMonth = '' }: { initialMonth?: string })
     getClients().then(setAllClients).catch(() => {});
     return getEvents(year).then(setEvents).finally(() => setLoading(false));
   };
-  useEffect(() => { load(); }, []);
+  useEffect(() => { load(); getTempUnlock().then(setUnlock).catch(() => {}); }, []);
 
   const clients = useMemo(() => [...new Set(events.map(e => e.cliente))].sort(), [events]);
   const knownClients = useMemo(() => [...new Set([...allClients, ...clients])].sort(), [allClients, clients]);
@@ -522,7 +526,7 @@ export default function Events({ initialMonth = '' }: { initialMonth?: string })
                       </div>
                     ) : (
                       <div className="flex gap-1">
-                        {!isViewer && !(isDirector && isEventLocked(e)) && (
+                        {!isViewer && !(isDirector && isEditBlocked(e)) && (
                           <button
                             onClick={() => startEdit(e)}
                             title={isDirector ? 'Editar datos del evento' : 'Editar facturación'}
