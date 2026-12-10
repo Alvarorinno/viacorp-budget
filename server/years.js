@@ -41,6 +41,11 @@ export const tempUnlockFor = user => {
   return u && Date.now() < Date.parse(u.until) ? u : null;
 };
 
+// Negocios que siguen editables aunque su mes esté cerrado (año y N° de estimación)
+const LOCK_EXEMPT = [{ year: 2026, estimacion: '3432' }];
+export const isLockExempt = (year, estimacion) =>
+  LOCK_EXEMPT.some(x => x.year === year && x.estimacion === String(estimacion ?? '').trim());
+
 export const isMonthLocked = (year, mes) => {
   const idx = MONTHS.indexOf(mes);
   if (idx === -1) return false;

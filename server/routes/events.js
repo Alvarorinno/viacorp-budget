@@ -2,7 +2,7 @@ import { Router } from 'express';
 import sql, { query } from '../db.js';
 import { authMiddleware } from './auth.js';
 import { normalizeCliente } from '../clientes.js';
-import { MONTHS, ensureSchema, parseYear, isMonthLocked, minEditableMonth, AREAS, AREA_FROM_YEAR, tempUnlockFor } from '../years.js';
+import { MONTHS, ensureSchema, parseYear, isMonthLocked, minEditableMonth, AREAS, AREA_FROM_YEAR, tempUnlockFor, isLockExempt } from '../years.js';
 
 const router = Router();
 router.use(authMiddleware);
@@ -71,7 +71,7 @@ router.put('/:id', async (req, res) => {
 
   // Bloqueo temporal: directores no pueden editar meses cerrados (antes del mes anterior al actual)
   const unlock = tempUnlockFor(req.user);
-  const unlocked = unlock && unlock.year === existing.year;
+  const unlocked = (unlock && unlock.year === existing.year) || isLockExempt(existing.year, existing.estimacion);
   if (isDirectorLike(req.user.role) && !unlocked && isMonthLocked(existing.year, existing.mes_evento)) {
     return res.status(403).json({ error: lockedMessage() });
   }

@@ -40,6 +40,11 @@ const isMonthLocked = (year: number, mes: string | null | undefined): boolean =>
   return idx !== -1 && year * 12 + idx < MIN_EDITABLE;
 };
 
+// Negocios que siguen editables aunque su mes esté cerrado (año y N° de estimación)
+const LOCK_EXEMPT = [{ year: 2026, estimacion: '3432' }];
+const isLockExempt = (year: number, e: Event) =>
+  LOCK_EXEMPT.some(x => x.year === year && x.estimacion === String(e.estimacion ?? '').trim());
+
 const emptyEvent = (months: string[]): Partial<Event> => ({
   estimacion: '', cliente: '', area: '', descripcion: '', presupuesto: 0, costo: 0,
   mes_evento: months[0] ?? 'Enero', factura: '', fecha_facturacion: '', mes_facturacion: '', estado_pago: ''
@@ -57,7 +62,7 @@ export default function Events({ initialMonth = '' }: { initialMonth?: string })
   // Desbloqueo temporal: permite editar (no borrar) eventos de meses cerrados mientras esté vigente
   const [unlock, setUnlock] = useState<{ year?: number; until?: string }>({});
   const unlockActive = unlock.year === year && !!unlock.until && Date.now() < Date.parse(unlock.until);
-  const isEditBlocked = (e: Event) => isEventLocked(e) && !unlockActive;
+  const isEditBlocked = (e: Event) => isEventLocked(e) && !unlockActive && !isLockExempt(year, e);
   const [allClients, setAllClients] = useState<string[]>([]);
   const [events, setEvents] = useState<Event[]>([]);
   const [loading, setLoading] = useState(true);
