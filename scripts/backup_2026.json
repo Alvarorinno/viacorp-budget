@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-13T20:49:54.676Z",
+  "fecha": "2026-12-16T16:38:35.791Z",
   "events": [
     {
       "id": 93,
@@ -4201,7 +4201,7 @@
       "cliente": "GOBIERNO",
       "descripcion": "Eventos Mascotas Noviembre 2026",
       "presupuesto": 9985771,
-      "costo": 6076569,
+      "costo": 5917102,
       "factura": null,
       "fecha_facturacion": null,
       "mes_evento": "Noviembre",
@@ -4209,7 +4209,7 @@
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-11 16:32:41",
-      "updated_at": "2026-12-09 15:36:41",
+      "updated_at": "2026-12-14 13:53:36",
       "year": 2026,
       "area": null
     },
@@ -4436,14 +4436,14 @@
       "descripcion": "BANCO ESTADO CONCIERTO MARIA BECERRA",
       "presupuesto": 13259277,
       "costo": 9584174,
-      "factura": null,
-      "fecha_facturacion": null,
+      "factura": "3662",
+      "fecha_facturacion": "2026-12-03",
       "mes_evento": "Diciembre",
-      "mes_facturacion": null,
+      "mes_facturacion": "Diciembre",
       "por_cobrar": null,
       "estado_pago": null,
       "created_at": "2026-11-20 23:19:35",
-      "updated_at": "2026-12-10 04:04:46",
+      "updated_at": "2026-12-14 18:34:16",
       "year": 2026,
       "area": null
     },
